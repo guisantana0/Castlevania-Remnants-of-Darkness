@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://beartgufu5i2u"]
 
-[ext_resource type="Script" uid="uid://d1meo0kgkc4ak" path="res://SampleProject/Scripts/floating_numbers.gd" id="1_hhsrs"]
+[ext_resource type="Script" uid="uid://d1meo0kgkc4ak" path="res://SampleProject/Scripts/Effects/floating_numbers.gd" id="1_hhsrs"]
 [ext_resource type="FontFile" uid="uid://ci2tmsivehkf6" path="res://assets/sprites/Font/Caja.ttf" id="2_4b5ty"]
 [ext_resource type="Script" uid="uid://dqmsky4espvna" path="res://SampleProject/Scripts/System/damage_numbers.gd" id="3_xa5cm"]
 

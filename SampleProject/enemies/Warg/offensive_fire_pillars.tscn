@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bsirgmminshxt" path="res://SampleProject/enemies/Warg/offensive_fire_pillars.gd" id="1_fvpks"]
 [ext_resource type="Texture2D" uid="uid://fufbp6clmn48" path="res://assets/sprites/Enemies/Warg/WargExplosion.png" id="1_j3eba"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_77a8p"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="2_ub67t"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_bluek"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="4_g07pk"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_77a8p"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="2_ub67t"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_bluek"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_g07pk"]
 [ext_resource type="AudioStream" uid="uid://baietjlntt48w" path="res://assets/sounds/Effects/Miscellaneous/Explosion.MP3" id="5_uxx1u"]
 
 [sub_resource type="Resource" id="Resource_dtl0v"]

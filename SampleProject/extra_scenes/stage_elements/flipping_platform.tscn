@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://crfh3diiu0273" path="res://SampleProject/Scripts/Stage_elements/flipping_platform.gd" id="1_p7kip"]
 [ext_resource type="Texture2D" uid="uid://bw70cwld6fi83" path="res://assets/sprites/Objects/Platforms/FlippingPlatform.png" id="2_ao8a2"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_k06qs"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_at6k5"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_k6dkr"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_k06qs"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_at6k5"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_k6dkr"]
 [ext_resource type="AudioStream" uid="uid://ctvwndpu3onmd" path="res://assets/sounds/Objects/MovingPlatform.wav" id="6_8y8ph"]
 
 [sub_resource type="Animation" id="Animation_slj5d"]

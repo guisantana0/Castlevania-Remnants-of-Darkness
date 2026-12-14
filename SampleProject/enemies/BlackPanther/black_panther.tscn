@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dj1w5vx1ut6l3"]
 
 [ext_resource type="Script" uid="uid://c0ga2jqionbg4" path="res://SampleProject/enemies/BlackPanther/black_panther.gd" id="1_gwyl7"]
-[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/EnemyStats.gd" id="2_qe57j"]
+[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/Combat/EnemyStats.gd" id="2_qe57j"]
 [ext_resource type="Texture2D" uid="uid://drjj5v6ma542g" path="res://assets/sprites/Enemies/BlackPanther.png" id="3_uwhgh"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_yjn0g"]
-[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/damage_location.gd" id="5_1t0ht"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="4_yjn0g"]
+[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/Effects/damage_location.gd" id="5_1t0ht"]
 [ext_resource type="PackedScene" uid="uid://beartgufu5i2u" path="res://SampleProject/extra_scenes/floating_numbers.tscn" id="6_jgnbr"]
 [ext_resource type="Script" uid="uid://d2kqkdfhgcbi7" path="res://SampleProject/Scripts/System/state_machine.gd" id="7_4rg5t"]
 [ext_resource type="Script" uid="uid://bh07sfmrok4hr" path="res://SampleProject/enemies/BlackPanther/BlackPantherIdle.gd" id="7_y0y6k"]

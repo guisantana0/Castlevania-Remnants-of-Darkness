@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cx8xffxtvfeoy" path="res://assets/sprites/Weapons/Spears/Naginata.png" id="1_4d2d0"]
 [ext_resource type="Script" uid="uid://cuc51tpbif06h" path="res://SampleProject/Scripts/HectorAnims/weapon_sprite.gd" id="2_mpmg7"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="3_nnc8q"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="3_nnc8q"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="4_3ldej"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="5_o2v7l"]
 [ext_resource type="Texture2D" uid="uid://dmnqsrnfygsh0" path="res://assets/sprites/Weapons/Spears/LanceSmear.png" id="6_duq7y"]

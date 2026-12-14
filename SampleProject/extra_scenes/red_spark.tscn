@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://jvlxbvrpvbmy"]
 
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="1_pjrsl"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="2_st27m"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="3_8e0c0"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="1_pjrsl"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="2_st27m"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="3_8e0c0"]
 [ext_resource type="AudioStream" uid="uid://rbu53sdiqr3y" path="res://assets/sounds/Powerups/RedSpark/RedSpark.mp3" id="4_ng3cf"]
 
 [sub_resource type="Resource" id="Resource_5t6oh"]

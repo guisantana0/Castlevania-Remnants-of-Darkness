@@ -20,7 +20,7 @@ Godot 4.7 2D metroidvania ("Castlevania: Remnants of Darkness"), GDScript. Most 
 
 ## Key wiring (from `project.godot`)
 
-- Autoloads: `MetSys`, `Global` (`SampleProject/Scripts/Global.gd`), `InputBuffer`, `InputHelper`.
+- Autoloads: `MetSys`, `Global` (`SampleProject/Scripts/System/Global.gd`), `InputBuffer`, `InputHelper`.
 - Metroidvania System settings: `res://SampleProject/Resources/Settings.tres`.
 - Enabled editor plugins: AsepriteWizard, GDTerminal, MetroidvaniaSystem (+EditorExtension), input_helper, kanban_tasks, levelshot.
 - Physics engine is `GodotPhysics2D`; physics layers are named in `project.godot` (`[layer_names]`).

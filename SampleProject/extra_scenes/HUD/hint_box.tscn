@@ -4,8 +4,8 @@
 [ext_resource type="FontFile" uid="uid://bkqeydh4cq86s" path="res://assets/sprites/Font/McMillen.ttf" id="2_e2c6u"]
 [ext_resource type="Script" uid="uid://diy6tlfq0jpgk" path="res://SampleProject/Scripts/System/Menu/ButtonTextEffect.gd" id="3_chrie"]
 [ext_resource type="Script" uid="uid://db2g34ep3sicd" path="res://SampleProject/Scripts/System/menu_sounds.gd" id="3_jwu5c"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_twsgs"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_bpbf7"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_twsgs"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_bpbf7"]
 [ext_resource type="AudioStream" uid="uid://bt2twsi6xy61v" path="res://assets/sounds/Menu/Window.wav" id="6_7n3ic"]
 
 [sub_resource type="Theme" id="Theme_0pcjg"]

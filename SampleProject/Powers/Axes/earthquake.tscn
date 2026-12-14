@@ -4,9 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="2_d2yue"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="3_87ham"]
 [ext_resource type="Texture2D" uid="uid://c04vxsdtq4ws2" path="res://assets/sprites/Effects/Debris2.png" id="4_87ham"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_5ih7p"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_x3nsr"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="7_n6ro3"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_5ih7p"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_x3nsr"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_n6ro3"]
 [ext_resource type="AudioStream" uid="uid://c8sswo2nsff1s" path="res://assets/sounds/Effects/Axes/Earthquake.wav" id="8_tq1e1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5liro"]

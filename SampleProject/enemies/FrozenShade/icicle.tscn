@@ -2,11 +2,11 @@
 
 [ext_resource type="Script" uid="uid://dfxn64uirbphf" path="res://SampleProject/enemies/FrozenShade/icicle.gd" id="1_3xbfm"]
 [ext_resource type="Texture2D" uid="uid://qew6d7gevaa7" path="res://assets/sprites/Enemies/FrozenShade/Icicle.png" id="2_3xbfm"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="3_kxxs6"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="3_kxxs6"]
 [ext_resource type="Texture2D" uid="uid://p1t5i4sxhu71" path="res://assets/sprites/Effects/floaty_64.png" id="4_4kxev"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_6smss"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_bk6v7"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="7_320vt"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_6smss"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_bk6v7"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_320vt"]
 [ext_resource type="AudioStream" uid="uid://c18u2n8gcdir5" path="res://assets/sounds/Enemies/FrozenShade/IcicleBreak.ogg" id="8_4w8p1"]
 [ext_resource type="AudioStream" uid="uid://1eyc20ikiagf" path="res://assets/sounds/Enemies/FrozenShade/IcicleBreak2.ogg" id="9_3hbxf"]
 

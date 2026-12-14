@@ -10,9 +10,9 @@
 [ext_resource type="PackedScene" uid="uid://crkxe62hk26kh" path="res://SampleProject/enemies/BlueRaven/kamikaze_raven.tscn" id="7_kcbfy"]
 [ext_resource type="PackedScene" uid="uid://cd8si4qapnx3j" path="res://SampleProject/extra_scenes/stage_elements/aguni_air_candle.tscn" id="8_ew403"]
 [ext_resource type="Script" uid="uid://c6xu10mmip2bc" path="res://SampleProject/Scripts/Stage_elements/aguni_laurel_event.gd" id="9_pa71a"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="11_kv6hq"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="12_puum6"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="13_7yo5r"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="11_kv6hq"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="12_puum6"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="13_7yo5r"]
 [ext_resource type="AudioStream" uid="uid://cquiw5ipwcxts" path="res://assets/sounds/Objects/PlatformActivate.MP3" id="14_p2dnd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m0ebm"]

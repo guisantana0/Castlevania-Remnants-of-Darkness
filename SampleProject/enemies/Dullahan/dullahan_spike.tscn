@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://btql1r5psei2s"]
 
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="1_e1smr"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="1_e1smr"]
 [ext_resource type="Script" uid="uid://ca0aaannp2l3e" path="res://SampleProject/enemies/Dullahan/DullahanSpike.gd" id="1_ifryw"]
 [ext_resource type="Texture2D" uid="uid://cw4h8icayu8fm" path="res://assets/sprites/Enemies/Dullahan/Spike.png" id="2_tosun"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_yihsi"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="5_esq15"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="6_mhj6l"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="4_yihsi"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="5_esq15"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="6_mhj6l"]
 [ext_resource type="AudioStream" uid="uid://dxcgrps002omt" path="res://assets/sounds/Enemies/Dullahan/Spike.wav" id="7_o2qfh"]
 
 [sub_resource type="Animation" id="Animation_5wgsr"]

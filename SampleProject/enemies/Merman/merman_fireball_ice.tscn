@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://hkair6desx4n"]
 
 [ext_resource type="Script" uid="uid://83h2kn4bangk" path="res://SampleProject/enemies/BonePillar/fireball.gd" id="1_gkp2l"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="2_mgdup"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="2_mgdup"]
 [ext_resource type="Texture2D" uid="uid://cgmoge4qy5jj1" path="res://assets/sprites/Enemies/Merman/ProjectileIce.png" id="3_36l0o"]
 [ext_resource type="Texture2D" uid="uid://p1t5i4sxhu71" path="res://assets/sprites/Effects/floaty_64.png" id="4_vre5a"]
 

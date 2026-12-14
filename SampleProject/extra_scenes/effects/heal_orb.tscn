@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://bwiayas7vdbi6" path="res://SampleProject/Scripts/Powers/heal_orb.gd" id="1_gfwwr"]
 [ext_resource type="Texture2D" uid="uid://b467qcralib2b" path="res://assets/sprites/PowerUps/HealOrb.png" id="1_l7h7c"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_40uhy"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_maj1p"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_27wur"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_40uhy"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_maj1p"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_27wur"]
 [ext_resource type="AudioStream" uid="uid://cpi3vmsn423y2" path="res://assets/sounds/Menu/MPHeal.MP3" id="6_055ns"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_1oury"]

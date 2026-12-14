@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://b8hoakgelq3rd"]
 
 [ext_resource type="Texture2D" uid="uid://ba6nxg37owbn5" path="res://assets/sprites/InnocentDevils/Flying/Crow/DashEffect.png" id="1_eoi23"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_fliro"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_83bhb"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="4_2535m"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_fliro"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_83bhb"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_2535m"]
 [ext_resource type="AudioStream" uid="uid://cvv8xcned7wyn" path="res://assets/sounds/Enemies/IceWolf/IceWolfTackle.wav" id="5_yahv3"]
 
 [sub_resource type="Animation" id="Animation_smggp"]

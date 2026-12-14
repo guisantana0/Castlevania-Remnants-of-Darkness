@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://csr468jtoewx3" path="res://SampleProject/Scripts/Stage_elements/hearts.gd" id="1_3kv6o"]
 [ext_resource type="Texture2D" uid="uid://cxtf7n57tpwda" path="res://assets/sprites/Items/Pickups/Hearts/SoulHeart.png" id="1_33cq2"]
 [ext_resource type="Texture2D" uid="uid://c6lkn1a8y44rh" path="res://assets/sprites/Items/Pickups/Hearts/Heart.png" id="2_k6pcm"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_tpijv"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_y7kkt"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_244dn"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_tpijv"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_y7kkt"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_244dn"]
 [ext_resource type="AudioStream" uid="uid://tt23b086nl2r" path="res://assets/sounds/Pickups/Heart.MP3" id="6_emw4u"]
 [ext_resource type="Script" uid="uid://bmdtgap5whiop" path="res://SampleProject/Scripts/System/wall_checker.gd" id="8_rwim1"]
 

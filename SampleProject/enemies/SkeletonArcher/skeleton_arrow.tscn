@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d3iwwckemf51v" path="res://SampleProject/enemies/SkeletonArcher/skeleton_arrow.gd" id="1_mkauj"]
 [ext_resource type="Texture2D" uid="uid://6sn7hb0uaw34" path="res://assets/sprites/Enemies/SkeletonArcher/Arrow.png" id="2_mkauj"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="3_vtre8"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="3_vtre8"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lqhfa"]
 size = Vector2(22.5, 2)

@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bvdm7bsigyeug" path="res://assets/sprites/Weapons/Greatswords/GreatSword.png" id="1_o0dy2"]
 [ext_resource type="Script" uid="uid://cuc51tpbif06h" path="res://SampleProject/Scripts/HectorAnims/weapon_sprite.gd" id="2_aowyg"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="3_fwc4p"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="3_fwc4p"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="4_ae78a"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="5_q328c"]
 [ext_resource type="Texture2D" uid="uid://d4f10nq3s01y2" path="res://assets/sprites/Weapons/BigWeaponTrail.png" id="6_0dgfi"]

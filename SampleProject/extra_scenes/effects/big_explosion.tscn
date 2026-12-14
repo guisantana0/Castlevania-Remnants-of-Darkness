@@ -1,9 +1,9 @@
 [gd_scene load_steps=11 format=3 uid="uid://sx5bpu32eldc"]
 
 [ext_resource type="Texture2D" uid="uid://cd5wfc51yc6hf" path="res://assets/sprites/Effects/BigExplosion.png" id="1_kecph"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_kol1d"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_bx3ow"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="4_66rhq"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_kol1d"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_bx3ow"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_66rhq"]
 [ext_resource type="AudioStream" uid="uid://baietjlntt48w" path="res://assets/sounds/Effects/Miscellaneous/Explosion.MP3" id="5_hlkgb"]
 
 [sub_resource type="Animation" id="Animation_npi4d"]

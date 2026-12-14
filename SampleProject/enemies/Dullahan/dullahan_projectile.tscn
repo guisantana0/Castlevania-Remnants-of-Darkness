@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://du621xlvbwtno"]
 
 [ext_resource type="Script" uid="uid://dnllvavaq65ah" path="res://SampleProject/enemies/Dullahan/dullahan_projectile.gd" id="1_7vnm6"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="2_dyvpc"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="2_dyvpc"]
 [ext_resource type="Texture2D" uid="uid://ccphsem7eyt5d" path="res://assets/sprites/Enemies/Dullahan/Projectile.png" id="3_nvb72"]
 
 [sub_resource type="Animation" id="Animation_rid6y"]

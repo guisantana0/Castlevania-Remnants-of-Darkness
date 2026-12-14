@@ -4,13 +4,13 @@
 [ext_resource type="Script" uid="uid://db2g34ep3sicd" path="res://SampleProject/Scripts/System/menu_sounds.gd" id="1_au8kn"]
 [ext_resource type="Script" uid="uid://mv7ssuq8mejy" path="res://SampleProject/extra_scenes/intro.gd" id="1_fcd3r"]
 [ext_resource type="PackedScene" uid="uid://c3xqaietfgs7l" path="res://SampleProject/Game.tscn" id="2_i1q8y"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="2_pe2ha"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="3_5vynk"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="2_pe2ha"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="3_5vynk"]
 [ext_resource type="AudioStream" uid="uid://bi6uvy0wvmj5e" path="res://assets/music/Prologue.mp3" id="5_2awoc"]
 [ext_resource type="AudioStream" uid="uid://c33cmvqjbvw48" path="res://assets/sounds/Effects/Miscellaneous/TitleReveal.ogg" id="6_phajc"]
 [ext_resource type="Texture2D" uid="uid://ull5m2ofoco2" path="res://assets/images/DevilForgemasterCrest.png" id="6_smxxw"]
 [ext_resource type="FontFile" uid="uid://chxn05h5dsxi2" path="res://assets/sprites/Font/OldLondon.ttf" id="7_vyeo7"]
-[ext_resource type="Texture2D" uid="uid://bmp0rc8hhjoml" path="res://logoresized.png" id="8_7cxo5"]
+[ext_resource type="Texture2D" uid="uid://bmp0rc8hhjoml" path="res://assets/images/logoresized.png" id="8_7cxo5"]
 
 [sub_resource type="Gradient" id="Gradient_sev68"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)

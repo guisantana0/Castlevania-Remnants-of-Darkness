@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bfmdlou80vegk"]
 
 [ext_resource type="Script" uid="uid://du6ce0vjwyypd" path="res://SampleProject/enemies/Rahab/rahab.gd" id="1_tagjd"]
-[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/EnemyStats.gd" id="2_tagjd"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_abklt"]
-[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/damage_location.gd" id="4_hwbks"]
+[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/Combat/EnemyStats.gd" id="2_tagjd"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_abklt"]
+[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/Effects/damage_location.gd" id="4_hwbks"]
 [ext_resource type="PackedScene" uid="uid://beartgufu5i2u" path="res://SampleProject/extra_scenes/floating_numbers.tscn" id="5_mdmht"]
 [ext_resource type="Script" uid="uid://d2kqkdfhgcbi7" path="res://SampleProject/Scripts/System/state_machine.gd" id="6_abklt"]
 [ext_resource type="Texture2D" uid="uid://dxnx2ylaeakd7" path="res://assets/sprites/Enemies/Rahab/Rahab.png" id="6_tagjd"]

@@ -2,9 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://dax08a2npeff5" path="res://assets/sprites/Characters/Carmilla/Carmilla.png" id="1_aa7wu"]
 [ext_resource type="Texture2D" uid="uid://p1t5i4sxhu71" path="res://assets/sprites/Effects/floaty_64.png" id="2_mge5l"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_gvp7f"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_rx5ld"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="5_wjpyf"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_gvp7f"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_rx5ld"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_wjpyf"]
 [ext_resource type="AudioStream" uid="uid://drbsnlyige8pb" path="res://assets/sounds/Effects/Miscellaneous/Teleport.mp3" id="6_ej7n8"]
 
 [sub_resource type="Animation" id="Animation_mkabe"]

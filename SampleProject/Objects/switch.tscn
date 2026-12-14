@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://b058pxnhr434m" path="res://SampleProject/Scripts/Stage_elements/switch.gd" id="1_lulx8"]
 [ext_resource type="Texture2D" uid="uid://c2xqqqcwte7rm" path="res://assets/sprites/Objects/Other/Switch.png" id="2_wkvhf"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_mly4o"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_tyspt"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_0ie3i"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_mly4o"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_tyspt"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_0ie3i"]
 [ext_resource type="AudioStream" uid="uid://ggsknublo0rg" path="res://assets/sounds/Objects/SwitchPushed.wav" id="6_m8s07"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5jpr3"]

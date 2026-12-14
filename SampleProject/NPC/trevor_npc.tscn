@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dkm3kcg1gq2kf"]
 
 [ext_resource type="Texture2D" uid="uid://c8goftbu4unje" path="res://assets/sprites/Characters/Trevor.png" id="1_bs615"]
-[ext_resource type="Script" uid="uid://d0r4wuj7sd0ga" path="res://SampleProject/Scripts/npc.gd" id="2_m6j1y"]
+[ext_resource type="Script" uid="uid://d0r4wuj7sd0ga" path="res://SampleProject/Scripts/Stage_elements/npc.gd" id="2_m6j1y"]
 
 [sub_resource type="Animation" id="Animation_m6j1y"]
 length = 0.001

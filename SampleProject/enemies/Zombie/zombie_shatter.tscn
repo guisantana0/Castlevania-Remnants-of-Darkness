@@ -8,9 +8,9 @@
 [ext_resource type="Texture2D" uid="uid://dba45w3fcayar" path="res://assets/sprites/Enemies/ZombieDeadCloth.png" id="6_cgo50"]
 [ext_resource type="Texture2D" uid="uid://cmxw3h3uf3v2" path="res://assets/sprites/Enemies/ZombieDeadHand2.png" id="7_ixah4"]
 [ext_resource type="Texture2D" uid="uid://bya12v3ftmcai" path="res://assets/sprites/Enemies/ZombieDeadHand.png" id="8_wmgje"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="9_f33j5"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="10_1krsa"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="11_rtxr3"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="9_f33j5"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="10_1krsa"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="11_rtxr3"]
 [ext_resource type="AudioStream" uid="uid://lhvvjm8aucp0" path="res://assets/sounds/Enemies/DeadPirate/DeadPiratePieceDrop.wav" id="12_ycpwu"]
 [ext_resource type="Texture2D" uid="uid://c75kgbqkyn6c5" path="res://assets/sprites/Effects/SmallFire.png" id="13_5d22h"]
 

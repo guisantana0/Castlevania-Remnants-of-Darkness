@@ -1,12 +1,12 @@
 [gd_scene load_steps=14 format=3 uid="uid://bhhgeq5d6tj2h"]
 
-[ext_resource type="Script" path="res://SampleProject/Scripts/hector_statue_break.gd" id="1_pdwos"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Stage_elements/hector_statue_break.gd" id="1_pdwos"]
 [ext_resource type="PackedScene" uid="uid://m63ujhw7p1ju" path="res://SampleProject/enemies/Medusa/medusa_statue.tscn" id="2_gb1oi"]
 [ext_resource type="Script" path="res://SampleProject/Scripts/Stage_elements/DestructibleBody.gd" id="3_erkes"]
 [ext_resource type="Texture2D" uid="uid://c04vxsdtq4ws2" path="res://assets/sprites/Effects/Debris2.png" id="4_okvfk"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_7jlkd"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_3ge5o"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="7_y5hsv"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_7jlkd"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_3ge5o"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_y5hsv"]
 [ext_resource type="AudioStream" uid="uid://ci4gtdwh6bnd0" path="res://assets/sounds/Objects/WallDamage.MP3" id="8_bw4t4"]
 [ext_resource type="AudioStream" uid="uid://svjxleypen1h" path="res://assets/sounds/Objects/WallBreak.MP3" id="9_yowbs"]
 

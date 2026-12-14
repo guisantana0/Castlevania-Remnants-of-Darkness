@@ -3,9 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://c0ukqscy555s7" path="res://assets/sprites/Objects/Candles/AguniCandle/AguniAirCandle.png" id="1_4lkdf"]
 [ext_resource type="Script" path="res://SampleProject/Scripts/Stage_elements/aguni_air_candle.gd" id="1_8otbg"]
 [ext_resource type="Texture2D" uid="uid://drvtj7bcv4lfp" path="res://assets/sprites/Objects/Candles/AguniCandle/AguniAirCandleFire.png" id="2_jrcvx"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_dsn5d"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_5c5ni"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="5_ikmfy"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_dsn5d"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_5c5ni"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_ikmfy"]
 [ext_resource type="AudioStream" uid="uid://bknt4envywgfg" path="res://assets/sounds/Enemies/Ukoback/UkobackFireball.MP3" id="6_1bk7v"]
 
 [sub_resource type="Animation" id="Animation_eiudy"]

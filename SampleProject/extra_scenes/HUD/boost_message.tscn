@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://eis0dhug4aed" path="res://SampleProject/Scripts/System/boost_message.gd" id="1_k1s44"]
 [ext_resource type="Texture2D" uid="uid://rirxjwqpuh14" path="res://assets/sprites/HUD/Popups/BoostLabels.png" id="1_p1gdp"]
 [ext_resource type="Shader" uid="uid://d16s7fbtr08rl" path="res://SampleProject/Shaders/wavy.gdshader" id="1_svnox"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_8r0hl"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_gtl21"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_7u7he"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_8r0hl"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_gtl21"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_7u7he"]
 [ext_resource type="AudioStream" uid="uid://c7ew7ylg8botq" path="res://assets/sounds/Effects/Miscellaneous/lvup.MP3" id="7_3gxsr"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c03fs"]

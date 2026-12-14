@@ -4,10 +4,10 @@
 [ext_resource type="Script" uid="uid://j5iw26g480fu" path="res://SampleProject/Scripts/System/life_vessel.gd" id="1_yx2o4"]
 [ext_resource type="PackedScene" uid="uid://blkgrf1pyhns1" path="res://SampleProject/extra_scenes/HUD/boost_message.tscn" id="2_wyfb2"]
 [ext_resource type="Texture2D" uid="uid://8jv7e7xlg4gb" path="res://assets/sprites/Items/Pickups/Boosters/HPMaxUp.png" id="4_2mhqe"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="7_cxv4q"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="8_h25pp"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="7_cxv4q"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="8_h25pp"]
 [ext_resource type="Texture2D" uid="uid://juoabc8ao3vk" path="res://assets/sprites/Items/Pickups/Boosters/HPUpParticles.png" id="9_4p38j"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="9_ysxcq"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="9_ysxcq"]
 [ext_resource type="AudioStream" uid="uid://djh3kkwjm0n4f" path="res://assets/sounds/Pickups/LifeUp.wav" id="10_pun3y"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3yniq"]

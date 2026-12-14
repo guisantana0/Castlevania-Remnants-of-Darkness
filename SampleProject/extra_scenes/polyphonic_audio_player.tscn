@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://chsi373nippdo"]
 
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="1_frplv"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="2_sey1v"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="3_2ndaa"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="1_frplv"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="2_sey1v"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="3_2ndaa"]
 [ext_resource type="AudioStream" uid="uid://baubt1rksjbty" path="res://assets/sounds/HectorMovement/jump.MP3" id="4_da3gs"]
 [ext_resource type="AudioStream" uid="uid://cghql4ik4xqao" path="res://assets/sounds/HectorMovement/Backdash.MP3" id="5_fov8f"]
 [ext_resource type="AudioStream" uid="uid://bc2alrbmrk7op" path="res://assets/sounds/HectorMovement/land.MP3" id="6_xlvwx"]

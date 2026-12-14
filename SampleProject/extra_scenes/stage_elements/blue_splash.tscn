@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bf2td186wiir2"]
 
 [ext_resource type="Script" uid="uid://c3opc6pprqeq2" path="res://SampleProject/Scripts/Stage_elements/blue_splash.gd" id="1_faxqq"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_1qn5r"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_1qn5r"]
 [ext_resource type="Texture2D" uid="uid://cjd3vuyl88ker" path="res://assets/sprites/Objects/Hazards/WaterJet.png" id="2_faxqq"]
 [ext_resource type="Texture2D" uid="uid://p1t5i4sxhu71" path="res://assets/sprites/Effects/floaty_64.png" id="4_6y5l7"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_c2cdt"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_ub0ew"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_c2cdt"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_ub0ew"]
 [ext_resource type="AudioStream" uid="uid://c52uvwkog5l2f" path="res://assets/sounds/Objects/BlueSplash.wav" id="6_tpah5"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_c2cdt"]

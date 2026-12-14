@@ -4,9 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://drbrgjphxixiq" path="res://SampleProject/enemies/IceWolf/ice_wolf_corpse.tscn" id="2_pedm4"]
 [ext_resource type="Script" uid="uid://co2dffa7rp4qa" path="res://SampleProject/Scripts/Stage_elements/DestructibleBody.gd" id="3_pedm4"]
 [ext_resource type="Texture2D" uid="uid://c04vxsdtq4ws2" path="res://assets/sprites/Effects/Debris2.png" id="4_3ffsv"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_6spgt"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_q02c0"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="7_fqfpf"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_6spgt"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_q02c0"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_fqfpf"]
 [ext_resource type="AudioStream" uid="uid://1eyc20ikiagf" path="res://assets/sounds/Enemies/FrozenShade/IcicleBreak2.ogg" id="7_rye22"]
 [ext_resource type="Texture2D" uid="uid://du0pw3yr45jd6" path="res://assets/sprites/Enemies/IceWolf/IceWolf.png" id="9_pedm4"]
 

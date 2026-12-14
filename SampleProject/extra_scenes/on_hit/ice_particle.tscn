@@ -1,9 +1,9 @@
 [gd_scene load_steps=11 format=3 uid="uid://burk60k5mdudw"]
 
 [ext_resource type="Texture2D" uid="uid://brw1jnqokwney" path="res://assets/sprites/Effects/IceCollision.png" id="1_av584"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_aal5s"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_42ju8"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="4_p512g"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_aal5s"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_42ju8"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_p512g"]
 [ext_resource type="AudioStream" uid="uid://dilfjuatytln6" path="res://assets/sounds/Powerups/ArcticShield/OpenShield/Hit.MP3" id="5_f5b8s"]
 
 [sub_resource type="Animation" id="Animation_vnxjy"]

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bc22rt5lbfl50" path="res://assets/sprites/Characters/Hector/HectorSprite2D.png" id="2_p0c8d"]
 [ext_resource type="Script" uid="uid://5kfmni2ssuj4" path="res://SampleProject/Scripts/System/hector_glow.gd" id="3_1a4on"]
 [ext_resource type="PackedScene" uid="uid://jda48nrn12d2" path="res://SampleProject/Weapons/short_sword.tscn" id="4_obbtq"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="5_8ri16"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="5_8ri16"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="6_4xhes"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="7_pnr1b"]
 [ext_resource type="Shader" uid="uid://diku0uk4in6gs" path="res://SampleProject/Shaders/aura.gdshader" id="8_kbvxk"]

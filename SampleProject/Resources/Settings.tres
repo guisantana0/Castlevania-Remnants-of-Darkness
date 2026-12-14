@@ -1,16 +1,14 @@
-[gd_resource type="Resource" load_steps=4 format=3 uid="uid://po1yy1ihchuv"]
+[gd_resource type="Resource" format=3 uid="uid://po1yy1ihchuv"]
 
-[ext_resource type="Script" path="res://SampleProject/Scripts/CustomElements.gd" id="1_v4ykp"]
-[ext_resource type="Script" path="res://addons/MetroidvaniaSystem/Scripts/Settings.gd" id="2_r56ns"]
+[ext_resource type="Script" uid="uid://vprfgn5ryh2i" path="res://SampleProject/Scripts/System/CustomElements.gd" id="1_v4ykp"]
+[ext_resource type="Script" uid="uid://b6jdwq7t6pl3e" path="res://addons/MetroidvaniaSystem/Scripts/Settings.gd" id="2_r56ns"]
 [ext_resource type="Resource" uid="uid://cpqftkus7vhk1" path="res://addons/MetroidvaniaSystem/Themes/SotN/Theme.tres" id="3_sttxb"]
 
 [resource]
 script = ExtResource("2_r56ns")
 theme = ExtResource("3_sttxb")
 map_root_folder = "res://SampleProject/Maps/"
-scene_template = ""
 in_game_cell_size = Vector2(480, 480)
-discover_whole_rooms = false
 custom_element_script = ExtResource("1_v4ykp")
 collectible_list = Array[Dictionary]([{
 "element": "Collectible",
@@ -19,4 +17,3 @@ collectible_list = Array[Dictionary]([{
 "element": "MapItem",
 "icon": "res://SampleProject/Sprites/MapItem.png"
 }])
-assign_uid_to_rooms = false

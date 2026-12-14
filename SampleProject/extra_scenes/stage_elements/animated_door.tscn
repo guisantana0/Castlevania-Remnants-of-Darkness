@@ -4,9 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://denj1subp1esr" path="res://assets/sprites/Objects/Doors/SpecialRooms/RedDoor.png" id="2_knn07"]
 [ext_resource type="Shader" uid="uid://diku0uk4in6gs" path="res://SampleProject/Shaders/aura.gdshader" id="3_dgsqs"]
 [ext_resource type="Texture2D" uid="uid://c8wefiqxotjyy" path="res://assets/sprites/Objects/Doors/SpecialRooms/DoorAura.png" id="4_5360m"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_cqt7r"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_oydja"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="7_51e78"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_cqt7r"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_oydja"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_51e78"]
 [ext_resource type="AudioStream" uid="uid://cuxhrofqam4iy" path="res://assets/sounds/Door/DoorOpen.MP3" id="8_nt3mj"]
 [ext_resource type="AudioStream" uid="uid://dscgm3b0gg1j8" path="res://assets/sounds/Door/DoorClose.MP3" id="9_2evjy"]
 

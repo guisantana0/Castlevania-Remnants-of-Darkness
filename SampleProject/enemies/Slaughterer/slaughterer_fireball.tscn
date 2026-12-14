@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://vahhb6gt3xq7" path="res://SampleProject/enemies/Slaughterer/slaughterer_fireball.gd" id="1_ent4r"]
 [ext_resource type="Texture2D" uid="uid://cqna60vlda4jl" path="res://assets/sprites/Enemies/Slaughterer/Fireball.png" id="1_uedwx"]
-[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Projectile.gd" id="2_l6oyb"]
+[ext_resource type="Script" uid="uid://bh3wvmd7w1g62" path="res://SampleProject/Scripts/Combat/Projectile.gd" id="2_l6oyb"]
 [ext_resource type="Texture2D" uid="uid://p1t5i4sxhu71" path="res://assets/sprites/Effects/floaty_64.png" id="4_ar37s"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lqhfa"]

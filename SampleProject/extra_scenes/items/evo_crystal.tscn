@@ -5,12 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://bntvnmo5oryn1" path="res://assets/sprites/Items/Pickups/EvoCrystals/EvoBlue.png" id="3_tytao"]
 [ext_resource type="Texture2D" uid="uid://cgc1jyvgj4475" path="res://assets/sprites/Items/Pickups/EvoCrystals/EvoGreen.png" id="4_jho8c"]
 [ext_resource type="Texture2D" uid="uid://b0taaanrk76c5" path="res://assets/sprites/Items/Pickups/EvoCrystals/EvoRed.png" id="4_tytao"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="5_jho8c"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="5_jho8c"]
 [ext_resource type="Texture2D" uid="uid://dqwchxkws6csy" path="res://assets/sprites/Items/Pickups/EvoCrystals/EvoYellow.png" id="5_mevta"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="6_mevta"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="6_mevta"]
 [ext_resource type="Texture2D" uid="uid://clxai2xxlk6p2" path="res://assets/sprites/Items/Pickups/EvoCrystals/EvoWhite.png" id="6_wif7x"]
 [ext_resource type="AudioStream" uid="uid://b4c6ln2078jmx" path="res://assets/sounds/Pickups/EvoCrystal.ogg" id="7_u7gwu"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="7_wif7x"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="7_wif7x"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_3yniq"]
 shader = ExtResource("3_6lnky")

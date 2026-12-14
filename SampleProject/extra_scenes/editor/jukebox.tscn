@@ -1,9 +1,9 @@
 [gd_scene load_steps=24 format=3 uid="uid://dscwbere4f0cg"]
 
 [ext_resource type="Script" path="res://SampleProject/Scripts/Editor/jukebox.gd" id="1_rf6r8"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_m3hgb"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_cmmx8"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="4_1bw12"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_m3hgb"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_cmmx8"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_1bw12"]
 [ext_resource type="AudioStream" uid="uid://b2hhmewc5j580" path="res://assets/music/GaribaldiTemple.ogg" id="5_csxxr"]
 [ext_resource type="AudioStream" uid="uid://bh5hppwruqd0i" path="res://assets/music/YoungNobleman.ogg" id="6_trjjl"]
 [ext_resource type="AudioStream" uid="uid://wfp61kihdjdb" path="res://assets/music/WindSFX.ogg" id="7_5bkv0"]

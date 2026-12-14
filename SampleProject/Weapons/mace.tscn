@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dra0vykw2igft" path="res://assets/sprites/Weapons/Axes/MaceNew.png" id="1_7sj6w"]
 [ext_resource type="Script" uid="uid://cuc51tpbif06h" path="res://SampleProject/Scripts/HectorAnims/weapon_sprite.gd" id="2_81mtq"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="3_a8kot"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="3_a8kot"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="4_owuyx"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="5_ml68p"]
 [ext_resource type="Texture2D" uid="uid://b05gac5xt6yer" path="res://assets/sprites/Weapons/Axes/MaceTrail.png" id="6_81yw6"]

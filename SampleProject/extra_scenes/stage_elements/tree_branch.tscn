@@ -3,9 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://cm67rjq4or1c8" path="res://assets/sprites/Tiles/mountain.png" id="1_00nrx"]
 [ext_resource type="Script" path="res://SampleProject/Scripts/Stage_elements/tree_branch.gd" id="1_eb5b6"]
 [ext_resource type="Texture2D" uid="uid://b14un0hnoriq2" path="res://assets/sprites/Effects/Fire2.png" id="2_po1fh"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_una0r"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="5_pawpu"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="6_qilik"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="4_una0r"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="5_pawpu"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="6_qilik"]
 [ext_resource type="AudioStream" uid="uid://cktbee6wn8k3o" path="res://assets/sounds/Enemies/Slaughterer/SmallExplosion.MP3" id="7_tpd0i"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xnp3l"]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=7 format=3 uid="uid://cwrf84g5mlucd"]
 
-[ext_resource type="Script" path="res://SampleProject/Scripts/Portal.gd" id="1_q6xcx"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Stage_elements/Portal.gd" id="1_q6xcx"]
 [ext_resource type="Texture2D" uid="uid://cargdawan7gao" path="res://SampleProject/Sprites/Portal.png" id="2_j5rn3"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_vq33u"]

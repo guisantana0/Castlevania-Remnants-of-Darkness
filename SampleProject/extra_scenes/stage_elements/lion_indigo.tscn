@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://rykt1a6ad5hg" path="res://SampleProject/Scripts/Stage_elements/lion_indigo.gd" id="1_1eutu"]
 [ext_resource type="Texture2D" uid="uid://wtplbsfcvna" path="res://assets/sprites/Objects/Background/IndigoLionHead.png" id="1_m85wn"]
 [ext_resource type="PackedScene" uid="uid://cor3lhdigpbnf" path="res://SampleProject/extra_scenes/stage_elements/waterfall.tscn" id="2_jvhr8"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_pearc"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_1eutu"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_0s44p"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_pearc"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_1eutu"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_0s44p"]
 [ext_resource type="AudioStream" uid="uid://hsx6jf5238fb" path="res://assets/sounds/Powerups/ActivateRelic.MP3" id="6_yn6ck"]
 
 [sub_resource type="Gradient" id="Gradient_jvhr8"]

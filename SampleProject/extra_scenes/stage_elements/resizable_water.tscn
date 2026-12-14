@@ -4,9 +4,9 @@
 [ext_resource type="Script" uid="uid://c2xa1t7v5m6yh" path="res://SampleProject/extra_scenes/stage_elements/resizable_water.gd" id="1_7li68"]
 [ext_resource type="PackedScene" uid="uid://dle4vdwj0t34f" path="res://SampleProject/extra_scenes/stage_elements/water_splash.tscn" id="2_y0euv"]
 [ext_resource type="PackedScene" uid="uid://c60jsfrlx85w3" path="res://SampleProject/extra_scenes/stage_elements/small_water_splash.tscn" id="3_ulaal"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_bifbc"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="5_kw0ln"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="6_ulaal"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="4_bifbc"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="5_kw0ln"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="6_ulaal"]
 [ext_resource type="AudioStream" uid="uid://crv7fk0e66soy" path="res://assets/sounds/Effects/Miscellaneous/BigSplash.wav" id="7_u0pe6"]
 [ext_resource type="AudioStream" uid="uid://iuq41xxsnubj" path="res://assets/sounds/Effects/Miscellaneous/SmallSplash.wav" id="8_kw0ln"]
 

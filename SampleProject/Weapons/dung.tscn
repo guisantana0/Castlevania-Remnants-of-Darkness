@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dqa7umi1qicxh" path="res://assets/sprites/Weapons/Spears/Dung.png" id="1_0psqs"]
 [ext_resource type="Script" uid="uid://cuc51tpbif06h" path="res://SampleProject/Scripts/HectorAnims/weapon_sprite.gd" id="2_qwpjc"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="3_fq762"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="3_fq762"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="4_h1ubx"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="5_p0hdx"]
 [ext_resource type="Texture2D" uid="uid://dmnqsrnfygsh0" path="res://assets/sprites/Weapons/Spears/LanceSmear.png" id="6_ujck1"]

@@ -10,9 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://cykk1moalws1d" path="res://assets/sprites/Objects/Tombstones/Bat_face.png" id="8_ju7so"]
 [ext_resource type="PackedScene" uid="uid://cuwu4qu7mdjwg" path="res://SampleProject/Objects/magic_platform.tscn" id="8_kpxyc"]
 [ext_resource type="Texture2D" uid="uid://ovauinf0lhdi" path="res://assets/sprites/Objects/Tombstones/Axe_face.png" id="9_c5snc"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="9_gwnil"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="10_kqma4"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="11_gljb3"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="9_gwnil"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="10_kqma4"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="11_gljb3"]
 [ext_resource type="AudioStream" uid="uid://bxt6p8rg1n288" path="res://assets/sounds/Objects/PlatformActivate.wav" id="12_7m0ux"]
 [ext_resource type="PackedScene" uid="uid://df43umeqy115k" path="res://SampleProject/extra_scenes/stage_elements/dialogue_box_trigger.tscn" id="15_grob6"]
 

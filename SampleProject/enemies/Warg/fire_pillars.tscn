@@ -1,9 +1,9 @@
 [gd_scene load_steps=11 format=3 uid="uid://1fl57luhpu2j"]
 
 [ext_resource type="Texture2D" uid="uid://fufbp6clmn48" path="res://assets/sprites/Enemies/Warg/WargExplosion.png" id="1_e2dfv"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_c2eys"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/AudioLibrary.gd" id="3_b5ttk"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/soundEffect.gd" id="4_v80ho"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_c2eys"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="3_b5ttk"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="4_v80ho"]
 [ext_resource type="AudioStream" uid="uid://baietjlntt48w" path="res://assets/sounds/Effects/Miscellaneous/Explosion.MP3" id="5_g0cdk"]
 
 [sub_resource type="Animation" id="Animation_sqrad"]

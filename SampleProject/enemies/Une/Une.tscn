@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bvk8m1t7uwv0b"]
 
 [ext_resource type="Script" uid="uid://seojws2cugms" path="res://SampleProject/enemies/Une/une.gd" id="1_gjbwa"]
-[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/EnemyStats.gd" id="2_rhebn"]
+[ext_resource type="Script" uid="uid://dwqs3a3odtwne" path="res://SampleProject/Scripts/Combat/EnemyStats.gd" id="2_rhebn"]
 [ext_resource type="Texture2D" uid="uid://clx8we11371aw" path="res://assets/sprites/Enemies/Une.png" id="3_6x6xy"]
-[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/damage_location.gd" id="4_puevq"]
+[ext_resource type="Script" uid="uid://d0ffw2f0aswn" path="res://SampleProject/Scripts/Effects/damage_location.gd" id="4_puevq"]
 [ext_resource type="PackedScene" uid="uid://beartgufu5i2u" path="res://SampleProject/extra_scenes/floating_numbers.tscn" id="5_ju41d"]
 [ext_resource type="Script" uid="uid://bac4u6temonpu" path="res://SampleProject/enemies/Une/UneWaiting.gd" id="6_3fqg2"]
 [ext_resource type="Script" uid="uid://d2kqkdfhgcbi7" path="res://SampleProject/Scripts/System/state_machine.gd" id="6_nbakd"]
@@ -11,7 +11,7 @@
 [ext_resource type="Script" uid="uid://jn5ufjy3jaii" path="res://SampleProject/enemies/Une/UneIdle.gd" id="8_hxt5t"]
 [ext_resource type="Script" uid="uid://cv501koewgrgo" path="res://SampleProject/enemies/Une/UneDying.gd" id="9_vyc26"]
 [ext_resource type="PackedScene" uid="uid://bdohr8arplesu" path="res://SampleProject/extra_scenes/effects/small_explosion.tscn" id="10_1t885"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="11_p0vwc"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="11_p0vwc"]
 
 [sub_resource type="Animation" id="Animation_tv560"]
 length = 0.001

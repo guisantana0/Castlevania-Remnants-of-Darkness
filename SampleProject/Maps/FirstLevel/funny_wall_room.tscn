@@ -6,9 +6,9 @@
 [ext_resource type="Script" uid="uid://c1lvw7nd46su7" path="res://SampleProject/Objects/illusion_wall.gd" id="4_e4kf1"]
 [ext_resource type="Texture2D" uid="uid://d07cares8flha" path="res://assets/sprites/Tiles/OoEMonastery3.png" id="4_vp3ri"]
 [ext_resource type="PackedScene" uid="uid://b1s5cb6jv4cm" path="res://SampleProject/extra_scenes/HUD/hint_box_trigger.tscn" id="5_ls1p6"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="6_bqy0e"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="7_5sy1b"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="8_gfqqm"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="6_bqy0e"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="7_5sy1b"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="8_gfqqm"]
 [ext_resource type="AudioStream" uid="uid://b2rp1jojfe45t" path="res://assets/sounds/Objects/MoveStone.MP3" id="9_k71je"]
 
 [sub_resource type="Curve" id="Curve_4bk40"]

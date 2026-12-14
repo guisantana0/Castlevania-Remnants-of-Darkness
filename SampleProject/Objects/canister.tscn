@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://ds8enf7ivwg6o"]
 
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="1_beicf"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="1_beicf"]
 [ext_resource type="Script" uid="uid://c4m6to36ljm6" path="res://SampleProject/Scripts/Stage_elements/canister.gd" id="1_yto3p"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="2_stgdq"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="2_stgdq"]
 [ext_resource type="Texture2D" uid="uid://dcofyfqruenet" path="res://assets/sprites/Objects/Canisters/Canister.png" id="2_vddg6"]
 [ext_resource type="PackedScene" uid="uid://cn5udljc46woc" path="res://SampleProject/extra_scenes/items/life_vessel.tscn" id="2_ysejs"]
 [ext_resource type="Texture2D" uid="uid://b14un0hnoriq2" path="res://assets/sprites/Effects/Fire2.png" id="3_hefti"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="3_oiy7i"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="3_oiy7i"]
 [ext_resource type="AudioStream" uid="uid://d36otnwl0rx7d" path="res://assets/sounds/Effects/Destructibles/Container.MP3" id="4_43fgi"]
 
 [sub_resource type="Resource" id="Resource_sork7"]

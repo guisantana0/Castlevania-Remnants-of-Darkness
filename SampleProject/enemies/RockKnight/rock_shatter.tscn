@@ -2,9 +2,9 @@
 
 [ext_resource type="Script" uid="uid://duqwcssmcq86k" path="res://SampleProject/enemies/SkeletonArcher/shatter.gd" id="1_3ln4c"]
 [ext_resource type="Texture2D" uid="uid://6s4vnunw8odx" path="res://assets/sprites/Enemies/RockKnight/RockShatter.png" id="2_3ln4c"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="3_egf31"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="4_6d1na"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="5_ip5bg"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="3_egf31"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="4_6d1na"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="5_ip5bg"]
 [ext_resource type="AudioStream" uid="uid://ykbxupe7sfkc" path="res://assets/sounds/Enemies/RockKnight/RockKnightBodyPartExploding.ogg" id="6_x2lyf"]
 [ext_resource type="AudioStream" uid="uid://ytg14yo7yexj" path="res://assets/sounds/Enemies/RockKnight/RockKnightDying.ogg" id="7_0m5i6"]
 [ext_resource type="Texture2D" uid="uid://rj61oason5be" path="res://assets/sprites/Effects/LowDebris.png" id="8_61c8u"]

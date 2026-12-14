@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c486cm7oyxyxs" path="res://assets/sprites/Weapons/Axes/BullovaNew.png" id="1_7wsxh"]
 [ext_resource type="Script" uid="uid://cuc51tpbif06h" path="res://SampleProject/Scripts/HectorAnims/weapon_sprite.gd" id="2_ui1ym"]
-[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/AttackLogic.gd" id="3_84xfd"]
+[ext_resource type="Script" uid="uid://bnqfu6md522u3" path="res://SampleProject/Scripts/Combat/AttackLogic.gd" id="3_84xfd"]
 [ext_resource type="PackedScene" uid="uid://bdq22d1u11qoc" path="res://SampleProject/extra_scenes/on_hit/hit_particle.tscn" id="4_1k27o"]
 [ext_resource type="PackedScene" uid="uid://burk60k5mdudw" path="res://SampleProject/extra_scenes/on_hit/ice_particle.tscn" id="5_bh38y"]
 [ext_resource type="Texture2D" uid="uid://d0l3ic8x4nscc" path="res://assets/sprites/Weapons/Axes/BullovaTrail.png" id="6_k3g8e"]

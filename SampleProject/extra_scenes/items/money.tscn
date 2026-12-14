@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://rum44mjshdlr"]
 
-[ext_resource type="Script" uid="uid://bmsao5kviu73c" path="res://SampleProject/Scripts/money.gd" id="1_vli05"]
+[ext_resource type="Script" uid="uid://bmsao5kviu73c" path="res://SampleProject/Scripts/Stage_elements/money.gd" id="1_vli05"]
 [ext_resource type="Script" uid="uid://c55s72qp2o4km" path="res://SampleProject/Scripts/System/coin.gd" id="2_4f0fn"]
 [ext_resource type="Texture2D" uid="uid://dcymuvw7on6dk" path="res://assets/sprites/Items/Pickups/Orbs/Coin.png" id="2_kh8ev"]
 [ext_resource type="Texture2D" uid="uid://bh7cvwpoyikx4" path="res://assets/sprites/Items/Pickups/Orbs/BlueCoin.png" id="3_ep0wj"]
@@ -9,8 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://kn358rpfckos" path="res://assets/sprites/Items/Pickups/Orbs/PlatinumCoin.png" id="6_adi4m"]
 [ext_resource type="Texture2D" uid="uid://ddvvnc0vodbva" path="res://assets/sprites/Items/Pickups/Orbs/SilverCoin.png" id="7_0oxqv"]
 [ext_resource type="Script" uid="uid://db2g34ep3sicd" path="res://SampleProject/Scripts/System/menu_sounds.gd" id="9_u44rf"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="10_h61gb"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="11_mgovo"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="10_h61gb"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="11_mgovo"]
 [ext_resource type="AudioStream" uid="uid://4wvxocon6qcv" path="res://assets/sounds/Pickups/GoldGet.MP3" id="12_sgehq"]
 [ext_resource type="Script" uid="uid://bmdtgap5whiop" path="res://SampleProject/Scripts/System/wall_checker.gd" id="13_5a84c"]
 

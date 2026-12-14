@@ -1,9 +1,9 @@
 [gd_scene load_steps=9 format=3 uid="uid://ck1mnijn185mk"]
 
-[ext_resource type="Script" path="res://SampleProject/Scripts/Enemy.gd" id="1_tpk3n"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="2_bfwkg"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/EnemyStats.gd" id="2_ymbv3"]
-[ext_resource type="Script" path="res://SampleProject/Scripts/damage_location.gd" id="3_uwtl6"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Combat/Enemy.gd" id="1_tpk3n"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="2_bfwkg"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Combat/EnemyStats.gd" id="2_ymbv3"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Effects/damage_location.gd" id="3_uwtl6"]
 [ext_resource type="PackedScene" uid="uid://beartgufu5i2u" path="res://SampleProject/extra_scenes/floating_numbers.tscn" id="4_kxqjw"]
 
 [sub_resource type="Curve" id="Curve_va3vl"]

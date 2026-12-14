@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://cgkm1v8ta1s47" path="res://SampleProject/Scripts/Stage_elements/frame.gd" id="1_h3ehx"]
 [ext_resource type="Texture2D" uid="uid://dxeec21cts246" path="res://assets/sprites/Tiles/TrainingRoom.png" id="1_m23ep"]
 [ext_resource type="Texture2D" uid="uid://cdlb81eg61l2g" path="res://assets/sprites/Objects/Other/Frame.png" id="2_h3ehx"]
-[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/polyphonic_audio_player.gd" id="4_uwina"]
-[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/AudioLibrary.gd" id="5_nnu1a"]
-[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/soundEffect.gd" id="6_877ya"]
+[ext_resource type="Script" uid="uid://b6rmc6evqalxh" path="res://SampleProject/Scripts/Audio/polyphonic_audio_player.gd" id="4_uwina"]
+[ext_resource type="Script" uid="uid://c8movixc3pc7b" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="5_nnu1a"]
+[ext_resource type="Script" uid="uid://o0uxsdxy5fxd" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="6_877ya"]
 [ext_resource type="AudioStream" uid="uid://bxt6p8rg1n288" path="res://assets/sounds/Objects/PlatformActivate.wav" id="7_uo6m7"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2qrt3"]

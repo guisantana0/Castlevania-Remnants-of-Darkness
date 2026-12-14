@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dfuncyp0yhrbk" path="res://SampleProject/enemies/Slinger/slinger.tscn" id="8_jc4s1"]
 [ext_resource type="PackedScene" uid="uid://bvk8m1t7uwv0b" path="res://SampleProject/enemies/Une/Une.tscn" id="9_j26jq"]
 [ext_resource type="PackedScene" uid="uid://crkxe62hk26kh" path="res://SampleProject/enemies/BlueRaven/kamikaze_raven.tscn" id="9_swo4r"]
-[ext_resource type="PackedScene" uid="uid://dsgptwmrb4dyu" path="res://breakable_wall.tscn" id="10_nywoq"]
+[ext_resource type="PackedScene" uid="uid://dsgptwmrb4dyu" path="res://SampleProject/extra_scenes/stage_elements/breakable_wall.tscn" id="10_nywoq"]
 [ext_resource type="PackedScene" uid="uid://cn5udljc46woc" path="res://SampleProject/extra_scenes/items/life_vessel.tscn" id="11_2n7ku"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3be15"]
