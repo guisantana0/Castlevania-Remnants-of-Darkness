@@ -33,6 +33,12 @@ Godot 4.7 2D metroidvania ("Castlevania: Remnants of Darkness"), GDScript. Most 
 - `.godot/` and `android/**` are gitignored (generated/build artifacts) — never commit them.
 - Debug output / errors surface via Godot's console; there is no separate test suite.
 
+## Agent tooling
+
+- `.opencode/agents/godot-dev.md` — primary Godot dev agent (default via `.opencode/opencode.jsonc`).
+- `.opencode/agents/godot-reviewer.md` — read-only review subagent.
+- `.opencode/skills/` — vendored skills from `vl4dt/godot-skills` (22) plus `gamedev-skills/awesome-gamedev-agent-skills` (router + Godot + disciplines/genres/workflows; other engines omitted). Load them with the `skill` tool; start with `router` when unsure.
+
 ## Remotes
 
 - Origin now points to the personal mirror `git@github.com:guisantana0/Castlevania-Remnants-of-Darkness.git` (SSH). The original upstream `GianImpr/Castlevania-Remnants-of-Darkness` is no longer configured.
