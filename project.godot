@@ -38,6 +38,7 @@ MetSys="*res://addons/MetroidvaniaSystem/Nodes/Singleton.tscn"
 Global="*res://SampleProject/Scripts/System/Global.gd"
 InputBuffer="*res://addons/input_buffer.gd"
 InputHelper="*res://addons/input_helper/input_helper.gd"
+GUIDE="*res://addons/guide/guide.gd"
 
 [debug]
 

@@ -94,6 +94,15 @@ func _process(delta: float) -> void:
 		loaded_settings = true
 		settings_node.triggerSettings()
 
+static func isTouchDevice() -> bool:
+	return OS.has_feature("mobile") or "--touch" in OS.get_cmdline_user_args()
+
+static func hasGamepad() -> bool:
+	return not Input.get_connected_joypads().is_empty() or "--pad" in OS.get_cmdline_user_args()
+
+static func isTouchControlsActive() -> bool:
+	return isTouchDevice() and not hasGamepad()
+
 func getStat(stat: String):
 	return player.stats.Stats[stat]
 	

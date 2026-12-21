@@ -1,0 +1,81 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c7whgyvva2jst" path="res://SampleProject/Scripts/System/touch_menu_controls.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://b3gum7x5yjsbb" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Dpad_Up_Unpressed.png" id="2_dpad_up"]
+[ext_resource type="Texture2D" uid="uid://gnvoi6u0ffdp" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Dpad_Down_Unpressed.png" id="3_dpad_down"]
+[ext_resource type="Texture2D" uid="uid://br17o8wgwbm6q" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Dpad_Left_Unpressed.png" id="4_dpad_left"]
+[ext_resource type="Texture2D" uid="uid://dpll8sp1lw65e" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Dpad_Right_Unpressed.png" id="5_dpad_right"]
+[ext_resource type="Texture2D" uid="uid://cfy1rx4d4wjdh" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Cross.png" id="6_accept"]
+[ext_resource type="Texture2D" uid="uid://civpcnwgbu5ky" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Circle.png" id="7_cancel"]
+[ext_resource type="Texture2D" uid="uid://bkttgyeuecjw" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Options.png" id="8_menu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dpad"]
+radius = 24.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_action"]
+radius = 49.64
+
+[node name="TouchMenuControls" type="CanvasLayer"]
+process_mode = 3
+layer = 32
+visible = false
+script = ExtResource("1_script")
+
+[node name="Buttons" type="Node2D" parent="."]
+modulate = Color(1, 1, 1, 0.35)
+
+[node name="Up" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(45, 313)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("2_dpad_up")
+shape = SubResource("CircleShape2D_dpad")
+passby_press = true
+action = "ui_up"
+
+[node name="Down" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(45, 413)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("3_dpad_down")
+shape = SubResource("CircleShape2D_dpad")
+passby_press = true
+action = "ui_down"
+
+[node name="Left" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(5, 363)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("4_dpad_left")
+shape = SubResource("CircleShape2D_dpad")
+passby_press = true
+action = "ui_left"
+
+[node name="Right" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(85, 363)
+scale = Vector2(1.5, 1.5)
+texture_normal = ExtResource("5_dpad_right")
+shape = SubResource("CircleShape2D_dpad")
+passby_press = true
+action = "ui_right"
+
+[node name="Accept" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(755, 370)
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("6_accept")
+shape = SubResource("CircleShape2D_action")
+passby_press = true
+action = "ui_accept"
+
+[node name="Cancel" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(660, 395)
+scale = Vector2(0.75, 0.75)
+texture_normal = ExtResource("7_cancel")
+shape = SubResource("CircleShape2D_action")
+passby_press = true
+action = "ui_cancel"
+
+[node name="Menu" type="TouchScreenButton" parent="Buttons"]
+position = Vector2(795, 12)
+scale = Vector2(0.6, 0.6)
+texture_normal = ExtResource("8_menu")
+shape = SubResource("CircleShape2D_action")
+passby_press = true
+action = "menu"

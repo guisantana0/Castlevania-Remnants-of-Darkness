@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://ull5m2ofoco2" path="res://assets/images/DevilForgemasterCrest.png" id="6_smxxw"]
 [ext_resource type="FontFile" uid="uid://chxn05h5dsxi2" path="res://assets/sprites/Font/OldLondon.ttf" id="7_vyeo7"]
 [ext_resource type="Texture2D" uid="uid://bmp0rc8hhjoml" path="res://assets/images/logoresized.png" id="8_7cxo5"]
+[ext_resource type="PackedScene" path="res://SampleProject/extra_scenes/touch_menu_controls.tscn" id="60_touchmenu"]
 
 [sub_resource type="Gradient" id="Gradient_sev68"]
 colors = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1)
@@ -323,3 +324,5 @@ theme_override_constants/outline_size = 8
 text = "INTRO_TEXT"
 horizontal_alignment = 1
 autowrap_mode = 2
+
+[node name="TouchMenuControls" parent="." instance=ExtResource("60_touchmenu")]

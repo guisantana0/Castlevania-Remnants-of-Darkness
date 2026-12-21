@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bi427jhyxfyx5" path="res://SampleProject/Scripts/System/Game.gd" id="1_xdpfu"]
 [ext_resource type="Script" uid="uid://1vp87s3hhyhn" path="res://SampleProject/Scripts/System/weapon.gd" id="2_6ajcc"]
+[ext_resource type="Texture2D" uid="uid://bhoi6nfung5ye" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_L2.png" id="43_l2btn"]
 [ext_resource type="PackedScene" uid="uid://dch8dyylb7526" path="res://addons/MetroidvaniaSystem/Template/Nodes/Minimap.tscn" id="3_a3gfy"]
 [ext_resource type="Script" uid="uid://c56hcudjs1xrt" path="res://SampleProject/Scripts/System/camera_2d.gd" id="3_mx3v0"]
 [ext_resource type="Texture2D" uid="uid://y13sdm3voch4" path="res://assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png" id="3_x7lpv"]
@@ -5545,6 +5546,44 @@ action = "ui_right"
 [node name="ChangeIDSkill" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=576477478]
 position = Vector2(516, 400)
 texture_normal = ExtResource("42_iw62n")
+shape = SubResource("CircleShape2D_es7rp")
+passby_press = true
+action = "next_skill"
+
+[node name="L2" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+position = Vector2(128, 103)
+texture_normal = ExtResource("43_l2btn")
+shape = SubResource("CircleShape2D_q3ieb")
+action = "l2"
+
+[node name="RStickUp" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+position = Vector2(597, 190)
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("39_t8vm2")
+shape = SubResource("CircleShape2D_es7rp")
+passby_press = true
+action = "rstick_up"
+
+[node name="RStickDown" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+position = Vector2(597, 262)
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("38_h6y1l")
+shape = SubResource("CircleShape2D_es7rp")
+passby_press = true
+action = "rstick_down"
+
+[node name="RStickLeft" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+position = Vector2(545, 222)
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("40_fiphx")
+shape = SubResource("CircleShape2D_es7rp")
+passby_press = true
+action = "previous_skill"
+
+[node name="RStickRight" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+position = Vector2(655, 222)
+scale = Vector2(1.2, 1.2)
+texture_normal = ExtResource("41_mca3i")
 shape = SubResource("CircleShape2D_es7rp")
 passby_press = true
 action = "next_skill"

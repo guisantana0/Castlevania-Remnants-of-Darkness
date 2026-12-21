@@ -211,6 +211,7 @@ func _ready() -> void:
 		fade_in_tween.tween_property(Global.fade_screen, "modulate", Color(1,1,1,0), 0.5)
 		
 		Global.game = self
+		touch_screen_enabled = Global.isTouchControlsActive()
 		load_data = Global.load_data
 		# A trick for static object reference (before static vars were a thing).
 		get_script().set_meta(&"singleton", self)

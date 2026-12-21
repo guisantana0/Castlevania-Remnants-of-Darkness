@@ -13,6 +13,7 @@
 [ext_resource type="AudioStream" uid="uid://crjwwfg00eh3" path="res://assets/sounds/Menu/MenuSelect.MP3" id="12_ix1y5"]
 [ext_resource type="FontFile" uid="uid://ma2njl02pxj6" path="res://assets/sprites/Font/Olondona.otf" id="12_wknf4"]
 [ext_resource type="AudioStream" uid="uid://ciixnwaj2l7s7" path="res://assets/sounds/Menu/Cursor.wav" id="12_wso6p"]
+[ext_resource type="PackedScene" path="res://SampleProject/extra_scenes/touch_menu_controls.tscn" id="60_touchmenu"]
 
 [sub_resource type="Animation" id="Animation_uxodi"]
 length = 0.001
@@ -377,3 +378,5 @@ theme_override_constants/outline_size = 8
 action_mode = 0
 text = "SOUND_SELECT_BUTTON"
 flat = true
+
+[node name="TouchMenuControls" parent="." instance=ExtResource("60_touchmenu")]

@@ -30,6 +30,7 @@
 [ext_resource type="Script" uid="uid://cn2gunra8sl6a" path="res://SampleProject/extra_scenes/LetterBox.gd" id="21_oeuxb"]
 [ext_resource type="Texture2D" uid="uid://d68ptw53k0mr" path="res://assets/sprites/HUD/NameEntry/Cursor.png" id="22_7brg1"]
 [ext_resource type="AudioStream" uid="uid://djntod7cvws4p" path="res://assets/sounds/Effects/Miscellaneous/NameChosen.MP3" id="29_rxu2w"]
+[ext_resource type="PackedScene" path="res://SampleProject/extra_scenes/touch_menu_controls.tscn" id="60_touchmenu"]
 
 [sub_resource type="Gradient" id="Gradient_ippbr"]
 offsets = PackedFloat32Array(0, 0.776)
@@ -2097,6 +2098,8 @@ audio_library = SubResource("Resource_wkgca")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1044038052]
 libraries/ = SubResource("AnimationLibrary_5gmm4")
 autoplay = &"appear"
+
+[node name="TouchMenuControls" parent="." instance=ExtResource("60_touchmenu")]
 
 [connection signal="focus_entered" from="NameEntry/ConfirmPanel/LabelAndButtons/ConfirmOptions/Options/Yes" to="NameEntry" method="_on_button_focused"]
 [connection signal="pressed" from="NameEntry/ConfirmPanel/LabelAndButtons/ConfirmOptions/Options/Yes" to="NameEntry" method="_on_yes_pressed"]

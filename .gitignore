@@ -2,3 +2,4 @@
 android/**
 
 *.tmp
+addons/godot-rapier2d/bin/~*
