@@ -44,8 +44,8 @@
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tnaqy"]
 texture = ExtResource("4_ulm54")
-texture_margin_left = 70.0
-texture_margin_right = 22.0
+texture_margin_left = 214.0
+texture_margin_right = 55.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cmfcn"]
 atlas = ExtResource("5_ulm54")
@@ -204,8 +204,8 @@ _data = {
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ulm54"]
 texture = ExtResource("11_d7iqj")
-texture_margin_left = 52.0
-texture_margin_right = 12.0
+texture_margin_left = 82.0
+texture_margin_right = 20.0
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_j5d0h"]
 gradient = SubResource("Gradient_vo48o")
@@ -659,9 +659,9 @@ mana_colors = Array[CompressedTexture2D]([ExtResource("2_cmfcn"), ExtResource("2
 
 [node name="Body" type="PanelContainer" parent="." unique_id=1861841537]
 layout_mode = 0
-offset_right = 140.0
-offset_bottom = 66.0
-scale = Vector2(2, 2)
+offset_right = 430.0
+offset_bottom = 215.0
+scale = Vector2(0.6511628, 0.6511628)
 theme_override_styles/panel = SubResource("StyleBoxTexture_tnaqy")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1653320853]
@@ -674,29 +674,29 @@ scale = Vector2(2, 2)
 [node name="Fog" type="TextureRect" parent="TextureRect" unique_id=2072618946]
 z_index = -1
 layout_mode = 0
-offset_left = 38.0
-offset_top = 19.5
-offset_right = 208.0
-offset_bottom = 47.5
+offset_left = 41.0
+offset_top = 20.75
+offset_right = 211.0
+offset_bottom = 49.25
 scale = Vector2(0.5, 0.5)
 texture = SubResource("AtlasTexture_cmfcn")
 
 [node name="IDFog" type="TextureRect" parent="TextureRect" unique_id=427451558]
 z_index = -1
 layout_mode = 0
-offset_left = 81.0
-offset_top = 43.0
-offset_right = 197.0
-offset_bottom = 71.0
+offset_left = 86.77
+offset_top = 45.12
+offset_right = 202.77
+offset_bottom = 65.81
 scale = Vector2(0.5, 0.5)
 texture = SubResource("AtlasTexture_w6egv")
 
 [node name="Health" type="TextureProgressBar" parent="TextureRect" unique_id=1801904138]
 layout_mode = 0
 offset_left = 70.0
-offset_top = 23.0
-offset_right = 135.0
-offset_bottom = 27.0
+offset_top = 24.2
+offset_right = 120.0
+offset_bottom = 28.2
 max_value = 10.0
 value = 2.0
 nine_patch_stretch = true
@@ -706,9 +706,9 @@ texture_progress = ExtResource("5_cmfcn")
 [node name="Mana" type="TextureProgressBar" parent="TextureRect" unique_id=288467193]
 layout_mode = 0
 offset_left = 70.0
-offset_top = 28.5
-offset_right = 135.0
-offset_bottom = 32.5
+offset_top = 29.7
+offset_right = 120.0
+offset_bottom = 33.7
 value = 100.0
 nine_patch_stretch = true
 texture_under = SubResource("GradientTexture2D_ii1cw")
@@ -718,11 +718,11 @@ texture_progress = ExtResource("2_2gb11")
 self_modulate = Color(0, 0.243137, 0.6, 1)
 z_index = -1
 layout_mode = 0
-offset_left = 10.0
-offset_top = 22.5
-offset_right = 74.0
-offset_bottom = 86.5
-scale = Vector2(0.5, 0.4)
+offset_left = 12.7
+offset_top = 24.95
+offset_right = 76.7
+offset_bottom = 88.95
+scale = Vector2(0.379, 0.379)
 fill_mode = 3
 texture_under = SubResource("GradientTexture2D_ulm54")
 texture_progress = SubResource("GradientTexture2D_2gb11")
@@ -733,37 +733,42 @@ autoplay = &"not_full"
 
 [node name="GuardHealth" type="HBoxContainer" parent="TextureRect" unique_id=548858788]
 layout_mode = 0
-offset_left = 12.0
-offset_top = 57.0
-offset_right = 40.0
-offset_bottom = 70.0
-theme_override_constants/separation = -3
+offset_left = 14.4
+offset_top = 61.3
+offset_right = 35.4
+offset_bottom = 71.3
+theme_override_constants/separation = 1
 alignment = 1
 
 [node name="GuardHealth1" type="TextureRect" parent="TextureRect/GuardHealth" unique_id=1840894193]
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 texture = ExtResource("6_w6egv")
-stretch_mode = 2
+expand_mode = 1
+stretch_mode = 5
 
 [node name="GuardHealth3" type="TextureRect" parent="TextureRect/GuardHealth/GuardHealth1" unique_id=941128565]
 layout_mode = 0
-offset_left = -0.142845
-offset_right = 7.85715
-offset_bottom = 9.0
+offset_right = 10.0
+offset_bottom = 10.0
 texture = ExtResource("6_w6egv")
-stretch_mode = 2
+expand_mode = 1
+stretch_mode = 5
 
 [node name="GuardHealth2" type="TextureRect" parent="TextureRect/GuardHealth" unique_id=1538974020]
+custom_minimum_size = Vector2(10, 10)
 layout_mode = 2
 texture = ExtResource("6_w6egv")
-stretch_mode = 2
+expand_mode = 1
+stretch_mode = 5
 
 [node name="GuardHealth3" type="TextureRect" parent="TextureRect/GuardHealth/GuardHealth2" unique_id=1270081339]
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 9.0
+offset_right = 10.0
+offset_bottom = 10.0
 texture = ExtResource("6_w6egv")
-stretch_mode = 2
+expand_mode = 1
+stretch_mode = 5
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="TextureRect/GuardHealth" unique_id=1985795701]
 libraries/ = SubResource("AnimationLibrary_a42be")
@@ -772,9 +777,9 @@ autoplay = &"glow"
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1332972496]
 layout_mode = 0
 offset_left = 96.0
-offset_top = 22.0
+offset_top = 24.0
 offset_right = 116.0
-offset_bottom = 30.0
+offset_bottom = 32.0
 scale = Vector2(2, 2)
 theme_override_constants/separation = 0
 alignment = 1
@@ -785,18 +790,21 @@ visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("19_tnaqy")
+expand_mode = 1
 
 [node name="TextureRect2" type="TextureRect" parent="HBoxContainer" unique_id=94375927]
 visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("20_ulm54")
+expand_mode = 1
 
 [node name="TextureRect3" type="TextureRect" parent="HBoxContainer" unique_id=174155773]
 visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("20_ulm54")
+expand_mode = 1
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="." unique_id=2071277136 node_paths=PackedStringArray("label")]
 visible = false
@@ -823,9 +831,9 @@ texture = ExtResource("10_n0ew2")
 layout_mode = 0
 offset_left = 94.0
 offset_top = 50.0
-offset_right = 194.0
-offset_bottom = 76.0
-scale = Vector2(2, 2)
+offset_right = 316.0
+offset_bottom = 105.0
+scale = Vector2(0.94545455, 0.94545455)
 theme_override_styles/panel = SubResource("StyleBoxTexture_ulm54")
 
 [node name="IDBars" type="TextureRect" parent="." unique_id=1614635468]
@@ -840,18 +848,18 @@ scale = Vector2(2, 2)
 visible = false
 modulate = Color(0.8862745, 0, 0.79607844, 1)
 layout_mode = 0
-offset_left = 52.5
-offset_top = 7.0
-offset_right = 97.5
-offset_bottom = 10.0
+offset_left = 60.75
+offset_top = 8.0
+offset_right = 94.75
+offset_bottom = 11.0
 texture = SubResource("GradientTexture2D_j5d0h")
 
 [node name="Hearts" type="TextureProgressBar" parent="IDBars" unique_id=267268534]
 layout_mode = 0
-offset_left = 52.0
-offset_top = 10.0
-offset_right = 74.0
-offset_bottom = 14.0
+offset_left = 60.25
+offset_top = 9.8
+offset_right = 94.0
+offset_bottom = 13.8
 max_value = 10.0
 value = 5.0
 nine_patch_stretch = true
@@ -860,10 +868,10 @@ texture_progress = ExtResource("12_hd2te")
 
 [node name="SkillIcon" type="TextureRect" parent="IDBars" unique_id=1897695995]
 layout_mode = 0
-offset_left = 6.5
-offset_top = 4.5
-offset_right = 38.5
-offset_bottom = 36.5
+offset_left = 8.17
+offset_top = 4.36
+offset_right = 40.17
+offset_bottom = 36.36
 scale = Vector2(0.45, 0.45)
 texture = ExtResource("13_yybq8")
 
@@ -871,10 +879,10 @@ texture = ExtResource("13_yybq8")
 self_modulate = Color(0, 0.5058824, 1, 1)
 z_index = -1
 layout_mode = 0
-offset_left = 5.0
-offset_top = 1.5
-offset_right = 43.0
-offset_bottom = 41.5
+offset_left = 8.17
+offset_top = 4.36
+offset_right = 40.17
+offset_bottom = 36.36
 scale = Vector2(0.45, 0.45)
 texture = SubResource("GradientTexture2D_w6egv")
 
@@ -967,10 +975,10 @@ texture = ExtResource("18_frmgq")
 
 [node name="ImageNumber" type="HBoxContainer" parent="." unique_id=1456232172]
 layout_mode = 0
-offset_left = 162.0
-offset_top = 66.0
-offset_right = 181.0
-offset_bottom = 74.0
+offset_left = 174.5
+offset_top = 66.6
+offset_right = 193.5
+offset_bottom = 74.6
 scale = Vector2(2, 2)
 theme_override_constants/separation = 0
 alignment = 1
@@ -981,18 +989,21 @@ visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("19_tnaqy")
+expand_mode = 1
 
 [node name="TextureRect2" type="TextureRect" parent="ImageNumber" unique_id=1380696064]
 visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("20_ulm54")
+expand_mode = 1
 
 [node name="TextureRect3" type="TextureRect" parent="ImageNumber" unique_id=1572086805]
 visible = false
 custom_minimum_size = Vector2(5, 8)
 layout_mode = 2
 texture = ExtResource("20_ulm54")
+expand_mode = 1
 
 [node name="BossBar" type="TextureRect" parent="." unique_id=1355017553 node_paths=PackedStringArray("animation", "yellow_bar", "blue_bar", "yellow_damage", "blue_damage", "damage_display_duration", "label", "orb_animation")]
 layout_mode = 1
@@ -1171,9 +1182,9 @@ texture = ExtResource("31_hlm7p")
 [node name="WeaponIcon" type="TextureRect" parent="." unique_id=1126412780]
 layout_mode = 0
 offset_left = 34.0
-offset_top = 30.0
+offset_top = 32.0
 offset_right = 66.0
-offset_bottom = 62.0
+offset_bottom = 64.0
 
 [node name="GoldHUD" type="Control" parent="." unique_id=1149572847 node_paths=PackedStringArray("gold_value", "increased_gold_value", "increased_gold_icon")]
 modulate = Color(1, 1, 1, 0)

@@ -32,22 +32,26 @@ var is_transparent: bool = false
 var opacity_trigger_offset: int = 0
 var id_mode_tween_color: Tween
 
-const BASE_BAR_SIZE: int = 48
+# Tamanhos em espaco local dos nos (o Body e o IDBody sao paineis 9-slice em
+# escala reduzida; ver NewHUD.tscn). _BODY_PIXEL_SCALE converte local -> tela.
+const BASE_BAR_SIZE: float = 50.0
 const MAX_BAR_SIZE: int = 130
-const BASE_BODY_SIZE: int = 140
+const BASE_BODY_SIZE: float = 430.0
+const BODY_PIXEL_SCALE: float = 0.6511628
 const DEFAULT_BODY_SIZE: int = 163
 const ID_OFFENSIVE_MODE_COLOR: Color = Color.RED
 const ID_DEFENSIVE_MODE_COLOR: Color = Color.DODGER_BLUE
 const ID_MODE_SWITCH_TWEEN_DURATION: float = 0.25
 const ID_NO_MODE_COLOR: Color = Color.BLACK
 
-const ID_BASE_BAR_SIZE: int = 33
+const ID_BASE_BAR_SIZE: float = 33.75
 const ID_MAX_BAR_SIZE: int = 90
-const ID_BASE_BODY_SIZE: int = 98
+const ID_BASE_BODY_SIZE: float = 222.0
+const ID_BODY_PIXEL_SCALE: float = 0.94545455
 const ID_DEFAULT_BODY_SIZE: int = 105
-const ID_FOG_BASE_SIZE: int = 116
+const ID_FOG_BASE_SIZE: float = 116.0
 
-const FOG_BASE_BODY_SIZE: int = 170
+const FOG_BASE_BODY_SIZE: float = 170.0
 
 var HP
 var MHP
@@ -137,9 +141,9 @@ func _process(delta: float) -> void:
 	else:
 		opacity_trigger_offset = 0
 	
-	if Global.player.position.x + opacity_trigger_offset <= hud_body.size.x*2 and Global.player.position.y - Global.camera.limit_top <= hud_body.size.y*2 and not isTransparent():
+	if Global.player.position.x + opacity_trigger_offset <= hud_body.size.x*BODY_PIXEL_SCALE and Global.player.position.y - Global.camera.limit_top <= hud_body.size.y*BODY_PIXEL_SCALE and not isTransparent():
 		setOpacity(0.1)
-	elif (Global.player.position.x + opacity_trigger_offset > hud_body.size.x*2 or Global.player.position.y - Global.camera.limit_top > hud_body.size.y*2) and isTransparent():
+	elif (Global.player.position.x + opacity_trigger_offset > hud_body.size.x*BODY_PIXEL_SCALE or Global.player.position.y - Global.camera.limit_top > hud_body.size.y*BODY_PIXEL_SCALE) and isTransparent():
 		setOpacity(1)
 
 func initBar(stat, maxStat, bar):
@@ -245,14 +249,14 @@ func updateMaxStat(stat, bar, delta, id_stat: bool = false):
 		bar.size.x = ID_BASE_BAR_SIZE*min(lerpf(1, 2.6, float(bar.max_value/10)/999), 2.6)
 	
 func updateBodySize():
-	var higher_bar_length = max(health.size.x, mana.size.x)
-	hud_body.size.x = BASE_BODY_SIZE-BASE_BAR_SIZE+higher_bar_length
-	(HUD_fog.texture as AtlasTexture).region.size.x = FOG_BASE_BODY_SIZE+(hud_body.size.x-BASE_BODY_SIZE)*2
+	var higher_bar_length: float = max(health.size.x, mana.size.x)
+	hud_body.size.x = BASE_BODY_SIZE+(higher_bar_length-BASE_BAR_SIZE)*2.0/BODY_PIXEL_SCALE
+	(HUD_fog.texture as AtlasTexture).region.size.x = FOG_BASE_BODY_SIZE+(hud_body.size.x-BASE_BODY_SIZE)*BODY_PIXEL_SCALE
 	HUD_fog.size.x = HUD_fog.texture.region.size.x
 	
 func updateIDBodySize():
-	id_hud_body.size.x = ID_BASE_BODY_SIZE-ID_BASE_BAR_SIZE+hearts.size.x
-	(id_hud_fog.texture as AtlasTexture).region.size.x = ID_FOG_BASE_SIZE+(id_hud_body.size.x-ID_BASE_BODY_SIZE)*2
+	id_hud_body.size.x = ID_BASE_BODY_SIZE+(hearts.size.x-ID_BASE_BAR_SIZE)*2.0/ID_BODY_PIXEL_SCALE
+	(id_hud_fog.texture as AtlasTexture).region.size.x = ID_FOG_BASE_SIZE+(id_hud_body.size.x-ID_BASE_BODY_SIZE)*ID_BODY_PIXEL_SCALE
 	id_hud_fog.size.x = id_hud_fog.texture.region.size.x
 
 func setOpacity(opacity: float) -> void:
