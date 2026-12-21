@@ -10,44 +10,44 @@ fase,categoria,subcategoria,arquivo,largura,altura,status,uso
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/Fog.png,1024,28,pendente,TextureRect@NewHUD.tscn scale=0.5x0.5 AtlasTexture
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/GuardHealth.png,8,8,pendente,
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/GuardLabel.png,21,7,pendente,TextureRect@NewHUD.tscn scale=0.44x0.44
-1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/Health.png,5,3,pendente,TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn
+1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/Health.png,133,80,feito,TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/Heart.png,7,7,pendente,TextureRect@NewHUD.tscn scale=0.25x0.25
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/Hearts.png,5,3,pendente,TextureProgressBar@inventory_menu.tscn ; TextureProgressBar@NewHUD.tscn
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/IDBodyBar.png,93,21,pendente,
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/RoD_marker_quill_white.png,22,39,pendente,Sprite2D@Game.tscn scale=2x2
-1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/RoD_minimap_border.png,50,51,pendente,TextureRect@Game.tscn scale=2x2
+1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/RoD_minimap_border.png,512,512,feito,TextureRect@Game.tscn scale=2x2
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/boss_HUD_body-no_orb.png,346,34,pendente,
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/boss_HUD_body.png,346,34,pendente,TextureRect@NewHUD.tscn scale=1.8x1.8
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/boss_HUD_divisions.png,346,34,pendente,TextureRect@NewHUD.tscn
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/miniboss_HUD_body.png,358,38,pendente,
 1,HUD/InGameHUD,HUD/InGameHUD,assets/sprites/HUD/InGameHUD/miniboss_HUD_divisions.png,358,38,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/Mana.png,5,3,pendente,TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn
-1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaFire.png,5,3,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaUnequipped.png,5,3,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaWater.png,5,3,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/Body.png,1526,640,feito,PanelContainer@NewHUD.tscn scale=2x2 9-slice
-1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/GuardHealth.png,14,13,pendente,TextureRect@NewHUD.tscn
-1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/IDBody.png,107,24,pendente,PanelContainer@NewHUD.tscn scale=2x2 9-slice
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/0.png,5,8,pendente,TextureRect@NewHUD.tscn
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/1.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/2.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/3.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/4.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/5.png,5,8,pendente,TextureRect@NewHUD.tscn
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/6.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/7.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/8.png,5,8,pendente,
-1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/9.png,5,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/0.png,6,8,pendente,TextureRect@NewHUD.tscn
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/1.png,5,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/2.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/3.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/4.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/5.png,6,8,pendente,TextureRect@NewHUD.tscn
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/6.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/7.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/8.png,6,8,pendente,
-1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/9.png,6,8,pendente,
+1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/Mana.png,133,80,feito,TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn
+1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaFire.png,133,80,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaUnequipped.png,133,80,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/MPBars,assets/sprites/HUD/InGameHUD/MPBars/ManaWater.png,133,80,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/Body.png,512,215,feito,PanelContainer@NewHUD.tscn scale=0.651x0.651 9-slice
+1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/GuardHealth.png,128,147,feito,TextureRect@NewHUD.tscn
+1,HUD/InGameHUD,HUD/InGameHUD/New,assets/sprites/HUD/InGameHUD/New/IDBody.png,256,55,feito,PanelContainer@NewHUD.tscn scale=0.945x0.945 9-slice
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/0.png,39,64,feito,TextureRect@NewHUD.tscn
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/1.png,24,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/2.png,37,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/3.png,36,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/4.png,39,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/5.png,35,64,feito,TextureRect@NewHUD.tscn
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/6.png,36,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/7.png,35,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/8.png,35,64,feito,
+1,HUD/InGameHUD,HUD/InGameHUD/New/Numbers,assets/sprites/HUD/InGameHUD/New/Numbers/9.png,36,64,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/0.png,111,184,feito,TextureRect@NewHUD.tscn
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/1.png,68,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/2.png,105,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/3.png,104,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/4.png,113,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/5.png,101,184,feito,TextureRect@NewHUD.tscn
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/6.png,103,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/7.png,102,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/8.png,100,184,feito,
+1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/9.png,103,184,feito,
 1,HUD/Numbers,HUD/Numbers,assets/sprites/HUD/Numbers/Of.png,8,8,pendente,TextureRect@NewHUD.tscn
 1,HUD/Gold,HUD/Gold,assets/sprites/HUD/Gold/GoldHigh.png,14,14,pendente,
 1,HUD/Gold,HUD/Gold,assets/sprites/HUD/Gold/GoldLow.png,6,6,pendente,
@@ -151,7 +151,7 @@ fase,categoria,subcategoria,arquivo,largura,altura,status,uso
 1,HUD/Title,HUD/Title,assets/sprites/HUD/Title/Logo.png,1161,434,pendente,
 1,HUD/Title,HUD/Title,assets/sprites/HUD/Title/NewLogo.png,1427,511,pendente,TextureRect@title_screen.tscn scale=0.5x0.5
 1,HUD/Title,HUD/Title,assets/sprites/HUD/Title/PressStart.png,279,10,pendente,TextureRect@title_screen.tscn scale=1.5x2
-1,HUD/Title,HUD/Title,assets/sprites/HUD/Title/sky.png,1024,1024,pendente,TextureRect@title_screen.tscn
+1,HUD/Title,HUD/Title,assets/sprites/HUD/Title/sky.png,1192,670,feito,TextureRect@title_screen.tscn
 1,HUD/NameEntry,HUD/NameEntry,assets/sprites/HUD/NameEntry/!.png,32,32,pendente,
 1,HUD/NameEntry,HUD/NameEntry,assets/sprites/HUD/NameEntry/&.png,32,32,pendente,
 1,HUD/NameEntry,HUD/NameEntry,assets/sprites/HUD/NameEntry/-.png,32,32,pendente,
@@ -279,7 +279,7 @@ fase,categoria,subcategoria,arquivo,largura,altura,status,uso
 3,Objetos,Objetos/Hazards,assets/sprites/Objects/Hazards/Guillotine/GuillotineStart.png,64,448,pendente,
 3,Objetos,Objetos/Hazards,assets/sprites/Objects/Hazards/Guillotine/Indigo_Temple_guillotine-alt.png,128,128,pendente,
 3,Objetos,Objetos/Hazards,assets/sprites/Objects/Hazards/Guillotine/Indigo_Temple_guillotine.png,128,128,pendente,
-3,Objetos,Objetos/Hazards,assets/sprites/Objects/Hazards/WaterJet.png,8554,22,pendente,Sprite2D@blue_splash.tscn frames=14x1
+3,Objetos,Objetos/Hazards,assets/sprites/Objects/Hazards/WaterJet.png,611,308,feito,Sprite2D@blue_splash.tscn frames=1x14
 3,Objetos,Objetos/Other,assets/sprites/Objects/Other/BreakableStatue.png,34,101,pendente,Sprite2D@breakable_statue.tscn scale=2x2
 3,Objetos,Objetos/Other,assets/sprites/Objects/Other/Frame.png,96,112,pendente,Sprite2D@frame.tscn scale=2x2
 3,Objetos,Objetos/Other,assets/sprites/Objects/Other/IceBlock.png,154,160,pendente,Sprite2D@ice_block.tscn scale=2x2
@@ -346,8 +346,8 @@ fase,categoria,subcategoria,arquivo,largura,altura,status,uso
 4,Inimigos,Inimigos/Decarabia,assets/sprites/Enemies/Decarabia/Bubbles.png,330,96,pendente,CPUParticles2D@decarabia.tscn
 4,Inimigos,Inimigos/Decarabia,assets/sprites/Enemies/Decarabia/Dash.png,264,96,pendente,Sprite2D@decarabia.tscn scale=-1x1 frames=4x1
 4,Inimigos,Inimigos/Decarabia,assets/sprites/Enemies/Decarabia/Decarabia.png,264,288,pendente,Sprite2D@decarabia.tscn frames=4x3
-4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombie.png,16704,2800,pendente,Sprite2D@dragon_zombie.tscn frames=36x8
-4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombieLaser.png,6032,350,pendente,Sprite2D@dragon_zombie.tscn frames=13x1
+4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombie.png,16704,2800,removido,
+4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombieLaser.png,3712,700,feito,Sprite2D@dragon_zombie.tscn frames=8x2
 4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombieProfile.png,225,153,pendente,
 4,Inimigos,Inimigos/DragonZombie,assets/sprites/Enemies/DragonZombie/DragonZombieTail.png,464,350,pendente,Sprite2D@dragon_zombie.tscn
 4,Inimigos,Inimigos/Dullahan,assets/sprites/Enemies/Dullahan/Dullahan.png,1500,750,pendente,Sprite2D@Dullahan.tscn scale=2x2 frames=10x5 ; Sprite2D@Dullahan.tscn frames=10x5
@@ -756,7 +756,7 @@ fase,categoria,subcategoria,arquivo,largura,altura,status,uso
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/ShortSwordSheathe.png,504,24,pendente,
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/ShortSwordSheatheTrail.png,363,42,pendente,
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/Short_Sword_boomerang.png,9,20,pendente,
-6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png,16,16,pendente,TextureRect@inventory_menu.tscn
+6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png,256,256,feito,TextureRect@inventory_menu.tscn
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/UpdatedShortSwordSheathe.png,1392,48,pendente,Sprite2D@short_sword.tscn frames=29x1 ; Sprite2D@animation_parser.tscn frames=29x1
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/Short Sword/UpdatedShortSwordSheatheTrail.png,858,84,pendente,Sprite2D@short_sword.tscn frames=13x1 ; Sprite2D@animation_parser.tscn frames=13x1
 6,Armas,Armas/Swords,assets/sprites/Weapons/Swords/ShortSwordSwing.png,370,31,pendente,Sprite2D@short_sword.tscn frames=5x1

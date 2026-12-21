@@ -6,29 +6,31 @@
 
 ## Resumo
 
-Progresso total: **1/3669 (0.0%)**
+Progresso total: **33/3669 (0.9%)**
 
 | Fase | Arquivos | Feitos | Progresso |
 |------|---------:|-------:|-----------|
-| 1 — HUD | 196 | 1 | 0.5% |
+| 1 — HUD | 196 | 30 | 15.3% |
 | 2 — Cenário (tiles e fundos) | 43 | 0 | 0.0% |
-| 3 — Objetos | 60 | 0 | 0.0% |
-| 4 — Inimigos | 105 | 0 | 0.0% |
+| 3 — Objetos | 60 | 1 | 1.7% |
+| 4 — Inimigos | 105 | 1 | 1.0% |
 | 5 — Personagens e Familiares | 257 | 0 | 0.0% |
-| 6 — Armas, Efeitos e Magias | 131 | 0 | 0.0% |
+| 6 — Armas, Efeitos e Magias | 131 | 1 | 0.8% |
 | 7 — Itens e Ícones | 2875 | 0 | 0.0% |
 | 8 — Extras | 2 | 0 | 0.0% |
 
+Arquivos novos fora do baseline: **4** (ver `python3 tools/upscale_progress.py --list-novos`).
+
 ## Fase 1 — HUD
 
-### HUD/InGameHUD — 1/39 (2.6%)
+### HUD/InGameHUD — 19/39 (48.7%)
 
 | Subcategoria | Arquivos | Feitos | % |
 |--------------|---------:|-------:|---|
-| HUD/InGameHUD | 22 | 0 | 0.0% |
-| HUD/InGameHUD/MPBars | 4 | 0 | 0.0% |
-| HUD/InGameHUD/New | 3 | 1 | 33.3% |
-| HUD/InGameHUD/New/Numbers | 10 | 0 | 0.0% |
+| HUD/InGameHUD | 22 | 2 | 9.1% |
+| HUD/InGameHUD/MPBars | 4 | 4 | 100.0% |
+| HUD/InGameHUD/New | 3 | 3 | 100.0% |
+| HUD/InGameHUD/New/Numbers | 10 | 10 | 100.0% |
 
 | Status | Arquivo | Dimensoes | Uso atual |
 |--------|---------|-----------|-----------|
@@ -43,49 +45,49 @@ Progresso total: **1/3669 (0.0%)**
 | pendente | `assets/sprites/HUD/InGameHUD/Fog.png` | 1024x28 | TextureRect@NewHUD.tscn scale=0.5x0.5 AtlasTexture |
 | pendente | `assets/sprites/HUD/InGameHUD/GuardHealth.png` | 8x8 |  |
 | pendente | `assets/sprites/HUD/InGameHUD/GuardLabel.png` | 21x7 | TextureRect@NewHUD.tscn scale=0.44x0.44 |
-| pendente | `assets/sprites/HUD/InGameHUD/Health.png` | 5x3 | TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn |
+| feito | `assets/sprites/HUD/InGameHUD/Health.png` | 133x80 | TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn |
 | pendente | `assets/sprites/HUD/InGameHUD/Heart.png` | 7x7 | TextureRect@NewHUD.tscn scale=0.25x0.25 |
 | pendente | `assets/sprites/HUD/InGameHUD/Hearts.png` | 5x3 | TextureProgressBar@inventory_menu.tscn ; TextureProgressBar@NewHUD.tscn |
 | pendente | `assets/sprites/HUD/InGameHUD/IDBodyBar.png` | 93x21 |  |
 | pendente | `assets/sprites/HUD/InGameHUD/RoD_marker_quill_white.png` | 22x39 | Sprite2D@Game.tscn scale=2x2 |
-| pendente | `assets/sprites/HUD/InGameHUD/RoD_minimap_border.png` | 50x51 | TextureRect@Game.tscn scale=2x2 |
+| feito | `assets/sprites/HUD/InGameHUD/RoD_minimap_border.png` | 512x512 | TextureRect@Game.tscn scale=2x2 |
 | pendente | `assets/sprites/HUD/InGameHUD/boss_HUD_body-no_orb.png` | 346x34 |  |
 | pendente | `assets/sprites/HUD/InGameHUD/boss_HUD_body.png` | 346x34 | TextureRect@NewHUD.tscn scale=1.8x1.8 |
 | pendente | `assets/sprites/HUD/InGameHUD/boss_HUD_divisions.png` | 346x34 | TextureRect@NewHUD.tscn |
 | pendente | `assets/sprites/HUD/InGameHUD/miniboss_HUD_body.png` | 358x38 |  |
 | pendente | `assets/sprites/HUD/InGameHUD/miniboss_HUD_divisions.png` | 358x38 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/MPBars/Mana.png` | 5x3 | TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/InGameHUD/MPBars/ManaFire.png` | 5x3 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/MPBars/ManaUnequipped.png` | 5x3 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/MPBars/ManaWater.png` | 5x3 |  |
-| feito | `assets/sprites/HUD/InGameHUD/New/Body.png` | 1526x640 | PanelContainer@NewHUD.tscn scale=2x2 9-slice |
-| pendente | `assets/sprites/HUD/InGameHUD/New/GuardHealth.png` | 14x13 | TextureRect@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/InGameHUD/New/IDBody.png` | 107x24 | PanelContainer@NewHUD.tscn scale=2x2 9-slice |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/0.png` | 5x8 | TextureRect@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/1.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/2.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/3.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/4.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/5.png` | 5x8 | TextureRect@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/6.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/7.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/8.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/InGameHUD/New/Numbers/9.png` | 5x8 |  |
+| feito | `assets/sprites/HUD/InGameHUD/MPBars/Mana.png` | 133x80 | TextureProgressBar@inventory_menu.tscn scale=44x3 ; TextureProgressBar@NewHUD.tscn |
+| feito | `assets/sprites/HUD/InGameHUD/MPBars/ManaFire.png` | 133x80 |  |
+| feito | `assets/sprites/HUD/InGameHUD/MPBars/ManaUnequipped.png` | 133x80 |  |
+| feito | `assets/sprites/HUD/InGameHUD/MPBars/ManaWater.png` | 133x80 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Body.png` | 512x215 | PanelContainer@NewHUD.tscn scale=0.651x0.651 9-slice |
+| feito | `assets/sprites/HUD/InGameHUD/New/GuardHealth.png` | 128x147 | TextureRect@NewHUD.tscn |
+| feito | `assets/sprites/HUD/InGameHUD/New/IDBody.png` | 256x55 | PanelContainer@NewHUD.tscn scale=0.945x0.945 9-slice |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/0.png` | 39x64 | TextureRect@NewHUD.tscn |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/1.png` | 24x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/2.png` | 37x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/3.png` | 36x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/4.png` | 39x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/5.png` | 35x64 | TextureRect@NewHUD.tscn |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/6.png` | 36x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/7.png` | 35x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/8.png` | 35x64 |  |
+| feito | `assets/sprites/HUD/InGameHUD/New/Numbers/9.png` | 36x64 |  |
 
-### HUD/Numbers — 0/11 (0.0%)
+### HUD/Numbers — 10/11 (90.9%)
 
 | Status | Arquivo | Dimensoes | Uso atual |
 |--------|---------|-----------|-----------|
-| pendente | `assets/sprites/HUD/Numbers/0.png` | 6x8 | TextureRect@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/Numbers/1.png` | 5x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/2.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/3.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/4.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/5.png` | 6x8 | TextureRect@NewHUD.tscn |
-| pendente | `assets/sprites/HUD/Numbers/6.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/7.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/8.png` | 6x8 |  |
-| pendente | `assets/sprites/HUD/Numbers/9.png` | 6x8 |  |
+| feito | `assets/sprites/HUD/Numbers/0.png` | 111x184 | TextureRect@NewHUD.tscn |
+| feito | `assets/sprites/HUD/Numbers/1.png` | 68x184 |  |
+| feito | `assets/sprites/HUD/Numbers/2.png` | 105x184 |  |
+| feito | `assets/sprites/HUD/Numbers/3.png` | 104x184 |  |
+| feito | `assets/sprites/HUD/Numbers/4.png` | 113x184 |  |
+| feito | `assets/sprites/HUD/Numbers/5.png` | 101x184 | TextureRect@NewHUD.tscn |
+| feito | `assets/sprites/HUD/Numbers/6.png` | 103x184 |  |
+| feito | `assets/sprites/HUD/Numbers/7.png` | 102x184 |  |
+| feito | `assets/sprites/HUD/Numbers/8.png` | 100x184 |  |
+| feito | `assets/sprites/HUD/Numbers/9.png` | 103x184 |  |
 | pendente | `assets/sprites/HUD/Numbers/Of.png` | 8x8 | TextureRect@NewHUD.tscn |
 
 ### HUD/Gold — 0/8 (0.0%)
@@ -265,14 +267,14 @@ Progresso total: **1/3669 (0.0%)**
 | pendente | `assets/sprites/HUD/Loading/AnimatedBackground.png` | 128x128 | TextureRect@loading_screen.tscn |
 | pendente | `assets/sprites/HUD/Loading/Background.png` | 512x448 | TextureRect@loading_screen.tscn |
 
-### HUD/Title — 0/4 (0.0%)
+### HUD/Title — 1/4 (25.0%)
 
 | Status | Arquivo | Dimensoes | Uso atual |
 |--------|---------|-----------|-----------|
 | pendente | `assets/sprites/HUD/Title/Logo.png` | 1161x434 |  |
 | pendente | `assets/sprites/HUD/Title/NewLogo.png` | 1427x511 | TextureRect@title_screen.tscn scale=0.5x0.5 |
 | pendente | `assets/sprites/HUD/Title/PressStart.png` | 279x10 | TextureRect@title_screen.tscn scale=1.5x2 |
-| pendente | `assets/sprites/HUD/Title/sky.png` | 1024x1024 | TextureRect@title_screen.tscn |
+| feito | `assets/sprites/HUD/Title/sky.png` | 1192x670 | TextureRect@title_screen.tscn |
 
 ### HUD/NameEntry — 0/43 (0.0%)
 
@@ -389,7 +391,7 @@ Progresso total: **1/3669 (0.0%)**
 
 ## Fase 3 — Objetos
 
-### Objetos — 0/60 (0.0%)
+### Objetos — 1/60 (1.7%)
 
 | Subcategoria | Arquivos | Feitos | % |
 |--------------|---------:|-------:|---|
@@ -399,7 +401,7 @@ Progresso total: **1/3669 (0.0%)**
 | Objetos/Chairs | 2 | 0 | 0.0% |
 | Objetos/Doors | 10 | 0 | 0.0% |
 | Objetos/Elevator | 2 | 0 | 0.0% |
-| Objetos/Hazards | 10 | 0 | 0.0% |
+| Objetos/Hazards | 10 | 1 | 10.0% |
 | Objetos/Other | 8 | 0 | 0.0% |
 | Objetos/Platforms | 3 | 0 | 0.0% |
 | Objetos/Tombstones | 4 | 0 | 0.0% |
@@ -448,7 +450,7 @@ Progresso total: **1/3669 (0.0%)**
 | pendente | `assets/sprites/Objects/Hazards/Guillotine/GuillotineStart.png` | 64x448 |  |
 | pendente | `assets/sprites/Objects/Hazards/Guillotine/Indigo_Temple_guillotine-alt.png` | 128x128 |  |
 | pendente | `assets/sprites/Objects/Hazards/Guillotine/Indigo_Temple_guillotine.png` | 128x128 |  |
-| pendente | `assets/sprites/Objects/Hazards/WaterJet.png` | 8554x22 | Sprite2D@blue_splash.tscn frames=14x1 |
+| feito | `assets/sprites/Objects/Hazards/WaterJet.png` | 611x308 | Sprite2D@blue_splash.tscn frames=1x14 |
 | pendente | `assets/sprites/Objects/Other/BreakableStatue.png` | 34x101 | Sprite2D@breakable_statue.tscn scale=2x2 |
 | pendente | `assets/sprites/Objects/Other/Frame.png` | 96x112 | Sprite2D@frame.tscn scale=2x2 |
 | pendente | `assets/sprites/Objects/Other/IceBlock.png` | 154x160 | Sprite2D@ice_block.tscn scale=2x2 |
@@ -470,7 +472,7 @@ Progresso total: **1/3669 (0.0%)**
 
 ## Fase 4 — Inimigos
 
-### Inimigos — 0/105 (0.0%)
+### Inimigos — 1/105 (1.0%)
 
 | Subcategoria | Arquivos | Feitos | % |
 |--------------|---------:|-------:|---|
@@ -482,7 +484,7 @@ Progresso total: **1/3669 (0.0%)**
 | Inimigos/DarkOctopus | 2 | 0 | 0.0% |
 | Inimigos/DeadPirate | 3 | 0 | 0.0% |
 | Inimigos/Decarabia | 3 | 0 | 0.0% |
-| Inimigos/DragonZombie | 4 | 0 | 0.0% |
+| Inimigos/DragonZombie | 4 | 1 | 25.0% |
 | Inimigos/Dullahan | 5 | 0 | 0.0% |
 | Inimigos/Ectoplasm | 4 | 0 | 0.0% |
 | Inimigos/Frog | 1 | 0 | 0.0% |
@@ -552,8 +554,8 @@ Progresso total: **1/3669 (0.0%)**
 | pendente | `assets/sprites/Enemies/Decarabia/Bubbles.png` | 330x96 | CPUParticles2D@decarabia.tscn |
 | pendente | `assets/sprites/Enemies/Decarabia/Dash.png` | 264x96 | Sprite2D@decarabia.tscn scale=-1x1 frames=4x1 |
 | pendente | `assets/sprites/Enemies/Decarabia/Decarabia.png` | 264x288 | Sprite2D@decarabia.tscn frames=4x3 |
-| pendente | `assets/sprites/Enemies/DragonZombie/DragonZombie.png` | 16704x2800 | Sprite2D@dragon_zombie.tscn frames=36x8 |
-| pendente | `assets/sprites/Enemies/DragonZombie/DragonZombieLaser.png` | 6032x350 | Sprite2D@dragon_zombie.tscn frames=13x1 |
+| removido | `assets/sprites/Enemies/DragonZombie/DragonZombie.png` | 16704x2800 |  |
+| feito | `assets/sprites/Enemies/DragonZombie/DragonZombieLaser.png` | 3712x700 | Sprite2D@dragon_zombie.tscn frames=8x2 |
 | pendente | `assets/sprites/Enemies/DragonZombie/DragonZombieProfile.png` | 225x153 |  |
 | pendente | `assets/sprites/Enemies/DragonZombie/DragonZombieTail.png` | 464x350 | Sprite2D@dragon_zombie.tscn |
 | pendente | `assets/sprites/Enemies/Dullahan/Dullahan.png` | 1500x750 | Sprite2D@Dullahan.tscn scale=2x2 frames=10x5 ; Sprite2D@Dullahan.tscn frames=10x5 |
@@ -894,7 +896,7 @@ Progresso total: **1/3669 (0.0%)**
 
 ## Fase 6 — Armas, Efeitos e Magias
 
-### Armas — 0/103 (0.0%)
+### Armas — 1/103 (1.0%)
 
 | Subcategoria | Arquivos | Feitos | % |
 |--------------|---------:|-------:|---|
@@ -903,7 +905,7 @@ Progresso total: **1/3669 (0.0%)**
 | Armas/Greatswords | 14 | 0 | 0.0% |
 | Armas/Knuckles | 3 | 0 | 0.0% |
 | Armas/Spears | 22 | 0 | 0.0% |
-| Armas/Swords | 55 | 0 | 0.0% |
+| Armas/Swords | 55 | 1 | 1.8% |
 
 | Status | Arquivo | Dimensoes | Uso atual |
 |--------|---------|-----------|-----------|
@@ -1003,7 +1005,7 @@ Progresso total: **1/3669 (0.0%)**
 | pendente | `assets/sprites/Weapons/Swords/Short Sword/ShortSwordSheathe.png` | 504x24 |  |
 | pendente | `assets/sprites/Weapons/Swords/Short Sword/ShortSwordSheatheTrail.png` | 363x42 |  |
 | pendente | `assets/sprites/Weapons/Swords/Short Sword/Short_Sword_boomerang.png` | 9x20 |  |
-| pendente | `assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png` | 16x16 | TextureRect@inventory_menu.tscn |
+| feito | `assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png` | 256x256 | TextureRect@inventory_menu.tscn |
 | pendente | `assets/sprites/Weapons/Swords/Short Sword/UpdatedShortSwordSheathe.png` | 1392x48 | Sprite2D@short_sword.tscn frames=29x1 ; Sprite2D@animation_parser.tscn frames=29x1 |
 | pendente | `assets/sprites/Weapons/Swords/Short Sword/UpdatedShortSwordSheatheTrail.png` | 858x84 | Sprite2D@short_sword.tscn frames=13x1 ; Sprite2D@animation_parser.tscn frames=13x1 |
 | pendente | `assets/sprites/Weapons/Swords/ShortSwordSwing.png` | 370x31 | Sprite2D@short_sword.tscn frames=5x1 |
