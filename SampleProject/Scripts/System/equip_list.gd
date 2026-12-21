@@ -199,6 +199,9 @@ func initList(list: Array[Dictionary]):
 		qty_scroll.scroll_vertical = 0
 		qty_list.add_child(qty_label)
 		button.icon = item_icon
+		# Mantem o icone em 16 px mesmo quando o asset original e em alta resolucao.
+		button.expand_icon = true
+		button.add_theme_constant_override("icon_max_width", 16)
 		button.text = item_name
 		children.append(button)
 		button["theme_override_styles/focus"] = button_glow

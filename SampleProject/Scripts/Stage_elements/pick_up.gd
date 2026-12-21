@@ -33,6 +33,14 @@ static var next_flag_to_use: int
 static var change_equipment: Callable
 signal picked
 
+# O Sprite2D original tem scale 2: icones 16x16 aparecem com 32 px. Icones em
+# alta resolucao sao reduzidos para caber no mesmo espaco (a luz e compensada).
+const SPRITE_BASE_SCALE: float = 2.0
+const ICON_DISPLAY_SIZE: float = 32.0
+var _light_base_scale: Vector2
+var _light_base_position: Vector2
+var _light_base_captured: bool = false
+
 enum ItemType {
 	ITEM,
 	WEAPON,
@@ -68,7 +76,26 @@ func _ready() -> void:
 		flash_timer.stop()
 		idle_timer.stop()
 		
-	sprite.texture = Global.player.stats.searchItemInCompendium(id, getCompendium(type))["icon"]
+	_applySpriteIcon(Global.player.stats.searchItemInCompendium(id, getCompendium(type))["icon"])
+
+func _applySpriteIcon(icon: Texture2D) -> void:
+	if sprite == null:
+		return
+	sprite.texture = icon
+	if icon == null or icon.get_width() <= 0 or icon.get_height() <= 0:
+		return
+	var largest: float = max(icon.get_width(), icon.get_height())
+	var target_scale: float = min(SPRITE_BASE_SCALE, ICON_DISPLAY_SIZE / largest)
+	sprite.scale = Vector2(target_scale, target_scale)
+	var light: PointLight2D = sprite.get_node_or_null("PointLight2D")
+	if light != null:
+		if not _light_base_captured:
+			_light_base_captured = true
+			_light_base_scale = light.scale
+			_light_base_position = light.position
+		var ratio: float = SPRITE_BASE_SCALE / target_scale
+		light.scale = _light_base_scale * ratio
+		light.position = _light_base_position * ratio
 
 func _on_idle_duration_timeout() -> void:
 	flash_timer.start()
@@ -245,4 +272,4 @@ func updateItemInformation():
 	var item = cur_compendium[id-1]
 	current_item_name = item[name_property]
 	if sprite != null:
-		sprite.texture = item.icon
+		_applySpriteIcon(item.icon)

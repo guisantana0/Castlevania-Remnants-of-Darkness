@@ -2378,6 +2378,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Weapon" unique_id=374678227]
 layout_mode = 0
+expand_mode = 1
 offset_left = 20.0
 offset_top = 10.0
 offset_right = 60.0
@@ -2397,6 +2398,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Artifact" unique_id=1829484377]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2416,6 +2418,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Relic" unique_id=1908346426]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2435,6 +2438,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Head" unique_id=1330264118]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2454,6 +2458,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Body" unique_id=1220583125]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2473,6 +2478,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Legs" unique_id=661662661]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2492,6 +2498,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Accessory 1" unique_id=772720905]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2512,6 +2519,7 @@ state_machine = NodePath("../../../../../..")
 
 [node name="Icon" type="TextureRect" parent="MenuStateMachine/Equip/Display/PanelContainer/Menu/HBoxContainer/Accessory 2" unique_id=934049155]
 layout_mode = 0
+expand_mode = 1
 offset_left = 19.0
 offset_top = 12.0
 offset_right = 59.0
@@ -2967,6 +2975,7 @@ offset_bottom = 40.0
 
 [node name="Weapon1" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickWeapons/QuickWeaponIcons" unique_id=669517827]
 layout_mode = 0
+expand_mode = 1
 offset_left = 77.0
 offset_top = 3.0
 offset_right = 109.0
@@ -2974,6 +2983,7 @@ offset_bottom = 35.0
 
 [node name="Weapon2" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickWeapons/QuickWeaponIcons" unique_id=1184516997]
 layout_mode = 0
+expand_mode = 1
 offset_left = 121.0
 offset_top = 44.0
 offset_right = 153.0
@@ -2981,6 +2991,7 @@ offset_bottom = 76.0
 
 [node name="Weapon3" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickWeapons/QuickWeaponIcons" unique_id=1706197584]
 layout_mode = 0
+expand_mode = 1
 offset_left = 77.0
 offset_top = 87.0
 offset_right = 109.0
@@ -2988,6 +2999,7 @@ offset_bottom = 119.0
 
 [node name="Weapon4" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickWeapons/QuickWeaponIcons" unique_id=1071552841]
 layout_mode = 0
+expand_mode = 1
 offset_left = 31.0
 offset_top = 45.0
 offset_right = 63.0
@@ -3026,6 +3038,7 @@ offset_bottom = 40.0
 
 [node name="Weapon1" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickRelics/QuickRelicIcons" unique_id=504425203]
 layout_mode = 0
+expand_mode = 1
 offset_left = 77.0
 offset_top = 3.0
 offset_right = 109.0
@@ -3033,6 +3046,7 @@ offset_bottom = 35.0
 
 [node name="Weapon2" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickRelics/QuickRelicIcons" unique_id=161090912]
 layout_mode = 0
+expand_mode = 1
 offset_left = 121.0
 offset_top = 44.0
 offset_right = 153.0
@@ -3040,6 +3054,7 @@ offset_bottom = 76.0
 
 [node name="Weapon3" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickRelics/QuickRelicIcons" unique_id=2136026020]
 layout_mode = 0
+expand_mode = 1
 offset_left = 77.0
 offset_top = 87.0
 offset_right = 109.0
@@ -3047,6 +3062,7 @@ offset_bottom = 119.0
 
 [node name="Weapon4" type="TextureRect" parent="MenuStateMachine/Equip/Display/QuickRelics/QuickRelicIcons" unique_id=1770776159]
 layout_mode = 0
+expand_mode = 1
 offset_left = 31.0
 offset_top = 45.0
 offset_right = 63.0

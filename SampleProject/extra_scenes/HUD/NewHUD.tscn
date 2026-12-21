@@ -1181,6 +1181,7 @@ texture = ExtResource("31_hlm7p")
 
 [node name="WeaponIcon" type="TextureRect" parent="." unique_id=1126412780]
 layout_mode = 0
+expand_mode = 1
 offset_left = 34.0
 offset_top = 32.0
 offset_right = 66.0

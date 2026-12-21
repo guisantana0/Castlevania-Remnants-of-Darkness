@@ -122,6 +122,8 @@ func initList(itemType: int) -> void:
 				qty_list.add_child(qty_label)
 			item_button.text = item["item_name"]
 			item_button.icon = item["icon"]
+			item_button.expand_icon = true
+			item_button.add_theme_constant_override("icon_max_width", 16)
 			item_list.add_child(item_button)
 			item_list.children.append(item_button)
 			item_button.desired_state = menu

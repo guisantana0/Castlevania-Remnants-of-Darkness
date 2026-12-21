@@ -16,6 +16,11 @@ var relic_wheel: bool = false
 var cursor_position: Position
 const BRIGHT_CURSOR_COLOR: Color = Color(1, 1, 1)
 const DARK_CURSOR_COLOR: Color = Color(0.5, 0.5, 0.5)
+# Tamanho final do icone na tela (os icones antigos 16x16 apareciam com 32 px,
+# pois o Node2D "Icons" tem scale 2). Icones em alta resolucao sao reduzidos
+# para caber no mesmo espaco.
+const ICON_DISPLAY_SIZE: float = 32.0
+const ICONS_NODE_SCALE: float = 2.0
 
 static var quickWeaponSwap: Callable
 static var quickRelicSwap: Callable
@@ -132,16 +137,28 @@ func _process(delta: float) -> void:
 func updateWeaponIcons() -> void:
 	for i in range(0, EquipMenu.quick_weapons.size()):
 		if EquipMenu.quick_weapons[i] != null:
-			slot_icons.get_child(i).texture = EquipMenu.quick_weapons[i].icon
+			_setSlotIcon(slot_icons.get_child(i), EquipMenu.quick_weapons[i].icon)
 		else:
-			slot_icons.get_child(i).texture = null
+			_setSlotIcon(slot_icons.get_child(i), null)
 
 func updateRelicIcons() -> void:
 	for i in range(0, EquipMenu.quick_relics.size()):
 		if EquipMenu.quick_relics[i] != null:
-			slot_icons.get_child(i).texture = EquipMenu.quick_relics[i].icon
+			_setSlotIcon(slot_icons.get_child(i), EquipMenu.quick_relics[i].icon)
 		else:
-			slot_icons.get_child(i).texture = null
+			_setSlotIcon(slot_icons.get_child(i), null)
+
+func _setSlotIcon(slot: Node, icon: Texture2D) -> void:
+	var sprite: Sprite2D = slot as Sprite2D
+	if sprite == null:
+		return
+	sprite.texture = icon
+	if icon == null:
+		return
+	var largest: float = max(icon.get_width(), icon.get_height())
+	if largest > 0:
+		var icon_scale: float = min(1.0, ICON_DISPLAY_SIZE / (largest * ICONS_NODE_SCALE))
+		sprite.scale = Vector2(icon_scale, icon_scale)
 
 func updateWheelTexture() -> void:
 	if relic_wheel:

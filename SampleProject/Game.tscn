@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://bi427jhyxfyx5" path="res://SampleProject/Scripts/System/Game.gd" id="1_xdpfu"]
 [ext_resource type="Script" uid="uid://1vp87s3hhyhn" path="res://SampleProject/Scripts/System/weapon.gd" id="2_6ajcc"]
-[ext_resource type="Texture2D" uid="uid://bhoi6nfung5ye" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_L2.png" id="43_l2btn"]
 [ext_resource type="PackedScene" uid="uid://dch8dyylb7526" path="res://addons/MetroidvaniaSystem/Template/Nodes/Minimap.tscn" id="3_a3gfy"]
 [ext_resource type="Script" uid="uid://c56hcudjs1xrt" path="res://SampleProject/Scripts/System/camera_2d.gd" id="3_mx3v0"]
 [ext_resource type="Texture2D" uid="uid://y13sdm3voch4" path="res://assets/sprites/Weapons/Swords/Short Sword/Short_Sword_icon_new.png" id="3_x7lpv"]
@@ -113,6 +112,7 @@
 [ext_resource type="Texture2D" uid="uid://c50ps33nritj7" path="res://assets/sprites/Items/InventoryIcons/Inventory_285.png" id="42_in0th"]
 [ext_resource type="Texture2D" uid="uid://bukgaq1m26bw3" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_Right_Stick.png" id="42_iw62n"]
 [ext_resource type="Texture2D" uid="uid://2xvplddkf5in" path="res://assets/sprites/Items/InventoryIcons/VersatileSpearIcon.png" id="43_7wik7"]
+[ext_resource type="Texture2D" uid="uid://bhoi6nfung5ye" path="res://addons/guide/ui/renderers/controllers/playstation/icons/PS5_L2.png" id="43_l2btn"]
 [ext_resource type="Texture2D" uid="uid://seheewb7knbc" path="res://assets/sprites/Items/InventoryIcons/Inventory_286.png" id="43_qvtt0"]
 [ext_resource type="PackedScene" uid="uid://ryrt25tl1hii" path="res://SampleProject/Weapons/versatile_spear.tscn" id="44_3oveg"]
 [ext_resource type="Texture2D" uid="uid://dj2485ajmbxmt" path="res://assets/sprites/Items/InventoryIcons/Inventory_287.png" id="44_pmr51"]
@@ -5383,9 +5383,9 @@ z_index = 99
 [node name="Border" type="TextureRect" parent="UI" unique_id=1407423390]
 z_index = 8
 offset_left = 758.0
-offset_right = 808.0
-offset_bottom = 51.0
-scale = Vector2(2, 2)
+offset_right = 1270.0
+offset_bottom = 512.0
+scale = Vector2(0.1953125, 0.1953125)
 texture = ExtResource("333_qyww0")
 
 [node name="PauseMenu" type="CanvasLayer" parent="." unique_id=808949865]
@@ -5550,13 +5550,13 @@ shape = SubResource("CircleShape2D_es7rp")
 passby_press = true
 action = "next_skill"
 
-[node name="L2" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+[node name="L2" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=1049687121]
 position = Vector2(128, 103)
 texture_normal = ExtResource("43_l2btn")
 shape = SubResource("CircleShape2D_q3ieb")
 action = "l2"
 
-[node name="RStickUp" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+[node name="RStickUp" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=2102688501]
 position = Vector2(597, 190)
 scale = Vector2(1.2, 1.2)
 texture_normal = ExtResource("39_t8vm2")
@@ -5564,7 +5564,7 @@ shape = SubResource("CircleShape2D_es7rp")
 passby_press = true
 action = "rstick_up"
 
-[node name="RStickDown" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+[node name="RStickDown" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=1294703142]
 position = Vector2(597, 262)
 scale = Vector2(1.2, 1.2)
 texture_normal = ExtResource("38_h6y1l")
@@ -5572,7 +5572,7 @@ shape = SubResource("CircleShape2D_es7rp")
 passby_press = true
 action = "rstick_down"
 
-[node name="RStickLeft" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+[node name="RStickLeft" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=286196651]
 position = Vector2(545, 222)
 scale = Vector2(1.2, 1.2)
 texture_normal = ExtResource("40_fiphx")
@@ -5580,7 +5580,7 @@ shape = SubResource("CircleShape2D_es7rp")
 passby_press = true
 action = "previous_skill"
 
-[node name="RStickRight" type="TouchScreenButton" parent="TouchScreenControls/Node2D"]
+[node name="RStickRight" type="TouchScreenButton" parent="TouchScreenControls/Node2D" unique_id=1323482730]
 position = Vector2(655, 222)
 scale = Vector2(1.2, 1.2)
 texture_normal = ExtResource("41_mca3i")
