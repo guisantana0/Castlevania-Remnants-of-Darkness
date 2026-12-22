@@ -86,8 +86,30 @@ enum Attribute {
 	ENFEEBLE = 14
 }
 
+const SETTINGS_FILE_PATH: String = "user://settings.cfg"
+const SETTINGS_SECTION_GENERAL: String = "general"
+
 func _ready() -> void:
+	loadSavedLanguage()
 	TranslationServer.set_locale(langs[language])
+
+func loadSavedLanguage() -> void:
+	var config := ConfigFile.new()
+	if config.load(SETTINGS_FILE_PATH) != OK:
+		return
+	var saved = config.get_value(SETTINGS_SECTION_GENERAL, "language", null)
+	if saved is int and saved >= 0 and saved < Languages.size():
+		language = Languages.values()[saved]
+	elif saved is String and langs.has(saved):
+		language = Languages.values()[langs.find(saved)]
+	if settings_node != null and settings_node.settings.has("language"):
+		settings_node.settings["language"] = int(language)
+
+func saveLanguage() -> void:
+	var config := ConfigFile.new()
+	config.load(SETTINGS_FILE_PATH)
+	config.set_value(SETTINGS_SECTION_GENERAL, "language", int(language))
+	config.save(SETTINGS_FILE_PATH)
 
 func _process(delta: float) -> void:
 	if not Engine.is_editor_hint() and game != null and not loaded_settings:

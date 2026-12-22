@@ -1,0 +1,275 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Script" path="res://SampleProject/Scripts/System/language_select.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Title/sky.png" id="2_sky"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_en.svg" id="3_flag_en"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_it.svg" id="4_flag_it"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_es.svg" id="5_flag_es"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_pt.svg" id="6_flag_pt"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_fr.svg" id="7_flag_fr"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_nl.svg" id="8_flag_nl"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_ru.svg" id="9_flag_ru"]
+[ext_resource type="Texture2D" path="res://assets/sprites/HUD/Flags/flag_zh.svg" id="10_flag_zh"]
+[ext_resource type="FontFile" path="res://assets/sprites/Font/McMillenBold.ttf" id="11_font_title"]
+[ext_resource type="FontFile" path="res://assets/sprites/Font/McMillen.ttf" id="12_font_name"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/System/menu_sounds.gd" id="13_menu_sounds"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/AudioLibrary.gd" id="14_audio_library"]
+[ext_resource type="Script" path="res://SampleProject/Scripts/Audio/soundEffect.gd" id="15_sound_effect"]
+[ext_resource type="AudioStream" path="res://assets/sounds/Menu/Cursor.wav" id="16_cursor"]
+[ext_resource type="AudioStream" path="res://assets/sounds/Menu/MenuSelect.MP3" id="17_select"]
+
+[sub_resource type="Resource" id="Resource_cursor"]
+script = ExtResource("15_sound_effect")
+Tag = "cursor"
+stream = ExtResource("16_cursor")
+
+[sub_resource type="Resource" id="Resource_select"]
+script = ExtResource("15_sound_effect")
+Tag = "select"
+stream = ExtResource("17_select")
+
+[sub_resource type="Resource" id="Resource_library"]
+script = ExtResource("14_audio_library")
+sound_effects = Array[ExtResource("15_sound_effect")]([SubResource("Resource_select"), SubResource("Resource_cursor")])
+
+[node name="LanguageSelect" type="Control" node_paths=PackedStringArray("title_label", "flag_grid", "sound")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+title_label = NodePath("Center/VBox/Title")
+flag_grid = NodePath("Center/VBox/Flags")
+sound = NodePath("Sounds")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_sky")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.04, 0.03, 0.07, 0.55)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 30
+alignment = 1
+
+[node name="Title" type="Label" parent="Center/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.953, 0.851, 0.553, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("11_font_title")
+theme_override_font_sizes/font_size = 42
+text = "LANGUAGE_SELECT_LABEL"
+horizontal_alignment = 1
+
+[node name="Flags" type="GridContainer" parent="Center/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 28
+theme_override_constants/v_separation = 18
+columns = 4
+
+[node name="FlagEnglish" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagEnglish"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("3_flag_en")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagEnglish"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "English"
+horizontal_alignment = 1
+
+[node name="FlagItalian" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagItalian"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("4_flag_it")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagItalian"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Italiano"
+horizontal_alignment = 1
+
+[node name="FlagSpanish" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagSpanish"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("5_flag_es")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagSpanish"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Español"
+horizontal_alignment = 1
+
+[node name="FlagPortuguese" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagPortuguese"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("6_flag_pt")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagPortuguese"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Português"
+horizontal_alignment = 1
+
+[node name="FlagFrench" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagFrench"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("7_flag_fr")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagFrench"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Français"
+horizontal_alignment = 1
+
+[node name="FlagDutch" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagDutch"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("8_flag_nl")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagDutch"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Nederlands"
+horizontal_alignment = 1
+
+[node name="FlagRussian" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagRussian"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("9_flag_ru")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagRussian"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "Русский"
+horizontal_alignment = 1
+
+[node name="FlagChinese" type="VBoxContainer" parent="Center/VBox/Flags"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="Flag" type="TextureButton" parent="Center/VBox/Flags/FlagChinese"]
+custom_minimum_size = Vector2(120, 80)
+layout_mode = 2
+focus_mode = 2
+texture_normal = ExtResource("10_flag_zh")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="Center/VBox/Flags/FlagChinese"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.9, 0.96, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("12_font_name")
+theme_override_font_sizes/font_size = 18
+text = "中文"
+horizontal_alignment = 1
+
+[node name="Sounds" type="AudioStreamPlayer" parent="."]
+volume_db = -12.0
+script = ExtResource("13_menu_sounds")
+audio_library = SubResource("Resource_library")

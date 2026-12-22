@@ -593,6 +593,7 @@ func changeLanguage(offset: int, button: InventoryButton) -> void:
 	Global.language = settings["language"]
 	setting_label.text = Global.Languages.keys()[settings["language"]]
 	TranslationServer.set_locale(Global.langs[settings["language"]])
+	Global.saveLanguage()
 	description.new_text = tr("LANGUAGE_DESC")
 
 func changeRumble(offset: int, button: InventoryButton) -> void:

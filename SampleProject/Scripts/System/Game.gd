@@ -346,6 +346,8 @@ func load_game():
 	Global.inventory.equip_slots.setEquipIcons(equip_icons)
 	Global.settings_node.joypad_binding_swaps = save_manager.get_value("binding_swaps")
 	Global.settings_node.settings = save_manager.get_value("settings")
+	if Global.settings_node.settings.has("language"):
+		Global.settings_node.settings["language"] = int(Global.language)
 	EquipMenu.deserializeQuickWeapons(save_manager.get_value("quick_weapons"))
 	EquipMenu.deserializeQuickRelics(save_manager.get_value("quick_relics"))
 	InputHelper.deserialize_inputs_for_actions(save_manager.get_value("key_mapping"))

@@ -20,7 +20,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Castlevania: Remnants of Darkness"
 config/tags=PackedStringArray("2d", "game", "metroidvania", "sequel")
-run/main_scene="res://SampleProject/extra_scenes/title_screen.tscn"
+run/main_scene="res://SampleProject/extra_scenes/language_select.tscn"
 config/features=PackedStringArray("4.8")
 run/max_fps=144
 boot_splash/stretch_mode=0
@@ -1055,7 +1055,7 @@ pointing/emulate_mouse_from_touch=false
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://translation.es.translation", "res://translation.it.translation", "res://translation.en.translation", "res://translation.fr.translation", "res://translation.nl.translation", "res://translation.pt_BR.translation")
+locale/translations=PackedStringArray("res://translation.es.translation", "res://translation.it.translation", "res://translation.en.translation", "res://translation.fr.translation", "res://translation.nl.translation", "res://translation.pt_BR.translation", "res://translation.ru.translation", "res://translation.zh.translation")
 
 [layer_names]
 
