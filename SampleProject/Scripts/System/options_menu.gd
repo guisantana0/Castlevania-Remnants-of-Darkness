@@ -6,10 +6,11 @@ class_name InvOptions
 @export var audio_menu: VBoxContainer
 @export var controller_menu: VBoxContainer
 @export var game_menu: VBoxContainer
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var settings: Dictionary
 @export var binding_buttons: GridContainer
 @export var description: RichTextLabelWithButtons
+@export var section_title: Label
 @export var language_label: Label
 var cur_button: InventoryButton
 var functions: Array[Callable] = [changeWindowMode, changeResolution, changeScaling, changeVsync, changeFramerate, changeFramerateDisplay, changeMasterVolume, changeSFXVolume, changeMusicVolume, changeVoiceVolume, changeControllerLayout, changeInputBuffer, changeDevice, changeLanguage, changeRumble]
@@ -383,6 +384,8 @@ func hideInnerMenu() -> void:
 	game_menu.visible = false
 	inner_menu = -1
 	description.new_text = ""
+	if section_title != null:
+		section_title.text = ""
 
 func initSubMenuButtons() -> void:
 	glow_timer.wait_time = 10
@@ -446,8 +449,9 @@ func _process(delta: float) -> void:
 func _on_change_glow_timeout():
 	if Global.game != null and Global.game.disable_lights:
 		return
-	for button in sub_menu_buttons:
-		button_glow.bg_color = Color(glow_intensity, 0, 0)
+	if button_glow is StyleBoxFlat:
+		for button in sub_menu_buttons:
+			button_glow.bg_color = Color(glow_intensity, 0, 0)
 		
 func on_sub_button_pressed(which):
 	if which == sub_menu_buttons[functions.size()-3]:

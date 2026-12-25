@@ -43,9 +43,9 @@ func updateStats():
 
 	
 func updateSkillList() -> void:
-	const SKILL_PANEL_MINIMUM_SIZE: Vector2 = Vector2(500, 40)
-	const SKILL_BUTTON_MINIMUM_SIZE: Vector2 = Vector2(400, 40)
-	const SKILL_COST_MINIMUM_SIZE: Vector2 = Vector2(50, 0)
+	const SKILL_PANEL_MINIMUM_SIZE: Vector2 = Vector2(500, 32)
+	const SKILL_BUTTON_MINIMUM_SIZE: Vector2 = Vector2(400, 32)
+	const SKILL_COST_MINIMUM_SIZE: Vector2 = Vector2(50, 32)
 	const BUTTON_FOCUSED_COLOR: Color = Color(1, 0.733, 0)
 	for ability: IDSkill in devil.stats.skills:
 		if not ability.unlocked:
@@ -58,7 +58,9 @@ func updateSkillList() -> void:
 		button.custom_minimum_size = SKILL_BUTTON_MINIMUM_SIZE
 		button.text = ability.name
 		button.icon = ability.icon
-		button.flat = true
+		button.flat = false
+		button.expand_icon = true
+		button.add_theme_constant_override("icon_max_width", 22)
 		button.add_theme_color_override("font_focus_color", BUTTON_FOCUSED_COLOR)
 		button.state_machine = get_parent()
 		button.alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -67,6 +69,7 @@ func updateSkillList() -> void:
 		var cost: Label = Label.new()
 		cost.custom_minimum_size = SKILL_COST_MINIMUM_SIZE
 		cost.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		cost.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 		cost.text = str(ability.cost)
 		
 		skill_panel.add_child(button)

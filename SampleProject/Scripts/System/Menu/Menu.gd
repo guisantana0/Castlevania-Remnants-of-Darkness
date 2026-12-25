@@ -1,7 +1,7 @@
 extends VBoxContainer
 class_name Menu
 
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 #var glow_timer = Timer.new()
 @export var sound: PolyphonicMenuAudio
 @export var menu: MenuState
@@ -16,7 +16,7 @@ var should_set_buttons: bool = true
 var tween: Tween
 var prev_button: Button
 const GLOW_SPEED: float = 0.4
-const GLOW_MIN_INTENSITY: Color = Color(0.43, 0.43, 0.43)
+const GLOW_MIN_INTENSITY: Color = Color(0.82, 0.87, 0.98)
 const GLOW_MAX_INTENSITY: Color = Color(1, 1, 1)
 var style_box_empty: StyleBoxEmpty = StyleBoxEmpty.new()
 
@@ -77,7 +77,6 @@ func setButtons() -> void:
 	for child in get_children():
 		if child is Button:
 			child.desired_state = menu
-			child["theme_override_styles/focus"] = style_box_empty
 			children.append(child)
 			if not child.pressed.is_connected(self.on_button_pressed.bind(child)):
 				child.pressed.connect(self.on_button_pressed.bind(child))
@@ -86,7 +85,6 @@ func setButtons() -> void:
 			for box_child in child.get_children():
 				if box_child is Button:
 					box_child.desired_state = menu
-					box_child["theme_override_styles/focus"] = style_box_empty
 					children.append(box_child)
 					box_child.pressed.connect(self.on_button_pressed.bind(box_child))
 					box_child.focus_entered.connect(self.on_focused.bind(box_child))

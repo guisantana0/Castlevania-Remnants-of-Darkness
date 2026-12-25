@@ -10,6 +10,8 @@ func on_button_pressed(which):
 	sound.play_sound_effect_from_library("confirm")
 	menu.inner_menu = which.get_index()
 	menu.menus[menu.inner_menu].visible = true
+	if menu.section_title != null:
+		menu.section_title.text = which.text
 	var but = menu.menus[menu.inner_menu].get_child(0).get_child(0)
 	menu.menus[menu.inner_menu].get_child(0).get_child(0).grab_focus() #Gets the first button in the Options VBoxContainer
 

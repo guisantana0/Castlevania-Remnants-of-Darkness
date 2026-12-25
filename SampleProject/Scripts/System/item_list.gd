@@ -1,6 +1,6 @@
 extends GridContainer
 
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var sound: PolyphonicMenuAudio
 @export var menu: MenuState
 @export var state_machine: MenuStateMachine

@@ -6,6 +6,8 @@ class_name SkillButtons
 @export var description: Node
 @export var labels: Control
 @export var command_label: RichTextLabelWithButtons
+@export var list_title: Label
+@export var detail_title: Label
 var button_index: int
 
 func _process(delta: float) -> void:
@@ -26,6 +28,8 @@ func on_focused(button):
 	super(button)
 	deleteList()
 	initList(button.get_index())
+	if list_title != null:
+		list_title.text = button.text
 	
 func on_button_pressed(which):
 	if skill_list.get_child_count() > 1:
@@ -69,6 +73,8 @@ func initList(skillType: int) -> void:
 			var skill_button = InventoryButton.new()
 			var cost_label = Label.new()
 			cost_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+			cost_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+			cost_label.custom_minimum_size = Vector2(0, 34)
 			if skill.cost_value > 0:
 				cost_label.text = "" + str(skill.cost_value) + " " + str(Skill.CostType.keys()[skill.cost_type])
 			else:
@@ -76,13 +82,15 @@ func initList(skillType: int) -> void:
 			cost_list.add_child(cost_label)
 			skill_button.text = skill["skill_name"]
 			skill_button.icon = skill["icon"]
+			skill_button.expand_icon = true
+			skill_button.add_theme_constant_override("icon_max_width", 24)
 			skill_list.add_child(skill_button)
 			skill_list.children.append(skill_button)
 			skill_button.desired_state = menu
 			skill_button.state_machine = state_machine
 			skill_button.alignment = HORIZONTAL_ALIGNMENT_LEFT
-			skill_button.custom_minimum_size.x = 192
-			skill_button.flat = true
+			skill_button.custom_minimum_size = Vector2(192, 34)
+			skill_button.flat = false
 			skill_button["theme_override_styles/focus"] = skill_list.button_glow
 			skill_button.pressed.connect(self.on_skill_button_pressed.bind(skill_button))
 			skill_button.focus_entered.connect(self.on_skill_focused.bind(skill_button))
@@ -117,12 +125,16 @@ func updateDescription(skill: Skill) -> void:
 	if skill:
 		skill_icon.texture = skill["icon"]
 		skill_text.new_text = skill["skill_description"]
+		if detail_title != null:
+			detail_title.text = skill["skill_name"]
 		if skill.command_input_serialized != "":
 			command_label.get_parent().visible = true
-			command_label.new_text = skill.command_input_serialized
+			command_label.new_text = "[center]" + skill.command_input_serialized + "[/center]"
 		else:
 			command_label.get_parent().visible = false
 	else:
 		skill_icon.texture = null
 		skill_text.new_text = ""
+		if detail_title != null:
+			detail_title.text = ""
 		command_label.get_parent().visible = false

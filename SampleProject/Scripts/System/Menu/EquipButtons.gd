@@ -3,7 +3,9 @@ class_name EquipButtons
 @export var equip_list: GridContainer
 @export var slot_type: Label
 @export var description: Control
+@export var list_title: Label
 var button_index: int
+const LIST_TITLES = ["MENU_EQUIP_LIST_WEAPON", "MENU_EQUIP_LIST_ARTIFACT", "MENU_EQUIP_LIST_RELIC", "MENU_EQUIP_LIST_HEADGEAR", "MENU_EQUIP_LIST_BODY", "MENU_EQUIP_LIST_LEGS", "MENU_EQUIP_LIST_ACCESSORY", "MENU_EQUIP_LIST_ACCESSORY"]
 const EQUIPPED_LABELS = ["EQUIPPED_WEAPON", "EQUIPPED_ARTIFACT", "EQUIPPED_RELIC", "EQUIPPED_HEADGEAR", "EQUIPPED_BODY", "EQUIPPED_LEGS", "EQUIPPED_ACC1", "EQUIPPED_ACC2"]
 
 enum DESCRIPTION_CHILDREN {
@@ -35,6 +37,8 @@ func on_button_pressed(which):
 func on_focused(which):
 	super(which)
 	button_index = which.get_index() 
+	if list_title != null and button_index < LIST_TITLES.size():
+		list_title.text = tr(LIST_TITLES[button_index])
 	equip_list.updateList()
 	var unequip_button = equip_list.get_child(0)
 	setEquippedGearDescription(button_index)

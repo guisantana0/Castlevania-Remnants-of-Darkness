@@ -1,9 +1,9 @@
 extends MenuState
 class_name InvHints
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var buttons: HintButtons
 @export var tutorial_box: VBoxContainer
-const MINIMUM_BUTTON_SIZE: Vector2 = Vector2(230, 65)
+const MINIMUM_BUTTON_SIZE: Vector2 = Vector2(232, 34)
 
 func enter():
 	animation.play_backwards("change")
@@ -34,7 +34,7 @@ func updateHintList() -> void:
 		button.alignment = HORIZONTAL_ALIGNMENT_CENTER
 		button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		button.custom_minimum_size = MINIMUM_BUTTON_SIZE
-		button.flat = true
+		button.flat = false
 		button.state_machine = buttons.state_machine
 		button.desired_state = self
 		buttons.add_child(button)

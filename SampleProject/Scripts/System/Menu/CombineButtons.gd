@@ -163,8 +163,10 @@ func initList(index, check_only_new_icons: bool = false) -> void:
 		item_button.state_machine = state_machine
 		item_button.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		item_button.custom_minimum_size.x = 250
-		item_button.custom_minimum_size.y = 32
-		item_button.flat = true
+		item_button.custom_minimum_size.y = 34
+		item_button.flat = false
+		item_button.expand_icon = true
+		item_button.add_theme_constant_override("icon_max_width", 22)
 		item_button["theme_override_styles/focus"] = item_list.button_glow
 		item_button.pressed.connect(self.on_item_button_pressed.bind(item_button))
 		item_button.focus_entered.connect(self.on_item_focused.bind(item_button))

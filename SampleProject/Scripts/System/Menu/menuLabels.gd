@@ -16,3 +16,6 @@ extends Control
 @export var preview_health_bar: TextureProgressBar
 @export var preview_mana_bar: TextureProgressBar
 @export var preview_synergy_bar: TextureProgressBar
+@export var hp_label: Label
+@export var next_label: Label
+@export var exp_bar: TextureProgressBar

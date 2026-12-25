@@ -1370,6 +1370,17 @@ HINT_18,Press [[Down]] + [[Cross]] to dive kick during a double jump.,"Premi [[D
 dopo aver effettuato un doppio salto.",Presiona [[Down]] + [[Cross]] durante un doble salto para realizar una patada en picada.,Pressione [[Down]] + [[Cross]] para realizar um chute descendente após um pulo duplo.,,Druk [[Down]] + [[Cross]] om te duik stampen tijdens een dubbele sprong.,,"Нажмите [[Down]] + [[Cross]] чтобы пнуть в падении
 во время двойного прыжка.",,在二段跳后按 [[Down]] + [[Cross]] 可以进行下踢。
 HINT_19,The flooded area is now accessible again.,L'acqua nella stanza sommersa è stata prosciugata.,,A área inundada está acessível novamente.,,,,,,被水淹没的区域现在可以重新进入了。
+HINT_20,"Count the Skeletons, Bats and Axe Armors
+in the tall room with the moving platform.","Conta gli Scheletri, i Pipistrelli e gli Axe Armors
+nell'alta stanza con la piattaforma mobile.","Cuenta los Esqueletos, los Murciélagos y los Axe Armors
+en la sala alta con la plataforma móvil.","Conte os Esqueletos, os Morcegos e os Axe Armors
+na sala alta com a plataforma móvel.","Comptez les Squelettes, les Chauves-souris et les Axe Armors
+dans la salle haute à la plateforme mobile.","Tel de Skeletten, de Vleermuizen en de Axe Armors
+in de hoge kamer met het bewegende platform.","أحصِ الهياكل العظمية والخفافيش ومحاربي الفؤوس
+في الغرفة العالية ذات المنصة المتحركة.","Посчитайте скелетов, летучих мышей и Axe Armor
+в высокой комнате с движущейся платформой.","Zähle die Skelette, die Fledermäuse und die Axe Armors
+im hohen Raum mit der beweglichen Plattform.","数一数高塔房间（有移动平台）里
+骷髅、蝙蝠和斧甲武士的数量。"
 GEMSTONE_REQUIRED,A gemstone can be inserted here.,Si può inserire una gemma qui.,Una gema puede ser insertada aquí.,Uma gema pode ser inserida aqui.,,Een edelsteen kan hier in gestoken worden.,,Сюда можно вставить драгоценный камень.,,好像这里能放一块宝石。
 GEMSTONE_INSERTED,The gemstone has been inserted.,È stata inserita la gemma.,La gema ha sido insertada.,A gema foi inserida.,,Een edelsteen is hier ingestoken.,,Драгоценный камень вставлен.,,宝石已经被放入。
 INTRO_TEXT,"1480, Wallachia
@@ -2888,3 +2899,17 @@ eigenschap hebben.[/color]",,"Данная сфера увеличивает с�
 激活这种魔导器后, 海克特可以拥有 [color=yellow]火系亲和力[/color], 每次攻击消耗3魔力并使得所有攻击都附有火焰属性。
 [color=#ff8080]如果你目前装备的武器自带一种元素属性，则这项技能不会生效。[/color]"
 LANGUAGE_SELECT_LABEL,Select Language,Seleziona la lingua,Selecciona el idioma,Selecione o idioma,Choisir la langue,Kies een taal,اختر اللغة,Выберите язык,Sprache auswählen,选择语言
+FOOTER_CONFIRM,Confirm,Conferma,Confirmar,Confirmar,Confirmer,Bevestigen,,Подтвердить,Bestätigen,确认
+FOOTER_BACK,Back,Indietro,Volver,Voltar,Retour,Zurück,,Назад,Zurück,返回
+FOOTER_CHANGE_CATEGORY,Change Category,Cambia categoria,Cambiar categoría,Mudar Categoria,Changer de catégorie,Categorie wijzigen,,Сменить категорию,Kategorie ändern,切换分类
+FOOTER_CHANGE_EQUIPMENT,Change Equipment,Cambia equipaggiamento,Cambiar equipo,Mudar Equipamento,Changer d'équipement,Apparatuur wijzigen,,Сменить снаряжение,Ausrüstung wechseln,更换装备
+MENU_SUBTITLE_SKILLS,Techniques Menu,Menu tecniche,Menú de técnicas,Menu de Técnicas,Menu des techniques,Techniekenmenu,,Меню техник,Technikmenü,技能菜单
+MENU_SUBTITLE_OPTIONS,Game Settings,Impostazioni di gioco,Configuración del juego,Configurações do Jogo,Paramètres du jeu,Spelinstellingen,,Настройки игры,Spieleinstellungen,游戏设置
+MENU_SUBTITLE_HINTS,Tutorials & Guides,Tutorial e guide,Tutoriales y guías,Tutoriais & Guias,Tutoriels et guides,Tutorials en gids,,Обучение и руководства,Tutorials & Leitfäden,教程与指南
+MENU_EQUIP_LIST_WEAPON,Available Weapons,Armi disponibili,Armas disponibles,Armas Disponíveis,Armes disponibles,Beschikbare wapens,,Доступное оружие,Verfügbare Waffen,可用武器
+MENU_EQUIP_LIST_ARTIFACT,Available Artifacts,Artefatti disponibili,Artefactos disponibles,Artefatos Disponíveis,Artefacts disponibles,Beschikbare artefacten,,Доступные артефакты,Verfügbare Artefakte,可用神器
+MENU_EQUIP_LIST_RELIC,Available Relics,Reliquie disponibili,Reliquias disponibles,Relíquias Disponíveis,Reliques disponibles,Beschikbare relikwieën,,Доступные реликвии,Verfügbare Relikte,可用魔导器
+MENU_EQUIP_LIST_HEADGEAR,Available Headgear,Copricapi disponibili,Tocados disponibles,Capacetes Disponíveis,Couvre-chefs disponibles,Hoofddeksels,,Доступные шлемы,Verfügbare Kopfbedeckungen,可用头盔
+MENU_EQUIP_LIST_BODY,Available Armor,Armature disponibili,Armaduras disponibles,Armaduras Disponíveis,Armures disponibles,Beschikbare harnassen,,Доступная броня,Verfügbare Rüstungen,可用护甲
+MENU_EQUIP_LIST_LEGS,Available Legs,Gambali disponibili,Botas disponibles,Botas Disponíveis,Jambiè­res disponibles,Beenbeschermers,,Доступные поножи,Verfügbare Beinschienen,可用腿甲
+MENU_EQUIP_LIST_ACCESSORY,Available Accessories,Accessori disponibili,Accesorios disponibles,Acessórios Disponíveis,Accessoires disponibles,Accessoires,,Доступные аксессуары,Verfügbares Zubehör,可用饰品

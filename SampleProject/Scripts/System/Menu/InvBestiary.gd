@@ -17,7 +17,7 @@ enum DropIndex {
 	DROP_RATE
 }
 
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var enemy_list: GridContainer
 @export_category("Bestiary Screens")
 @export var encyclopedia: Control
@@ -33,6 +33,10 @@ enum DropIndex {
 @export var drops: VBoxContainer
 @export var tolerances: HBoxContainer
 @export var weaknesses: HBoxContainer
+@export_category("Refactor header")
+@export var title_banner: Control
+@export var title_label: Control
+@export var footer: Control
 var stylebox_empty: StyleBoxFlat = StyleBoxFlat.new()
 
 var current_screen: BestiaryScreen
@@ -110,13 +114,23 @@ func on_focused(which) -> void:
 func wasBeaten(enemy_id: int) -> bool:
 	return Global.player.stats.enemy_compendium[enemy_id].killed > 0
 
+func setHeaderVisible(is_visible: bool) -> void:
+	if title_banner != null:
+		title_banner.visible = is_visible
+	if title_label != null:
+		title_label.visible = is_visible
+	if footer != null:
+		footer.visible = is_visible
+
 func resetBestiaryMenu() -> void:
 	current_screen = BestiaryScreen.LIST
 	encyclopedia.modulate = Color.WHITE
 	monster_profile.modulate = Color.TRANSPARENT
+	setHeaderVisible(true)
 	
 func openMonsterProfile() -> void:
 	current_screen = BestiaryScreen.PROFILE
+	setHeaderVisible(false)
 	transition_tween = get_tree().create_tween()
 	transition_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
 	transition_tween.tween_property(encyclopedia, "modulate", Color.TRANSPARENT, TWEEN_DURATION)
@@ -124,6 +138,7 @@ func openMonsterProfile() -> void:
 	
 func openEncyclopedia() -> void:
 	current_screen = BestiaryScreen.LIST
+	setHeaderVisible(true)
 	transition_tween = get_tree().create_tween()
 	transition_tween.set_pause_mode(Tween.TWEEN_PAUSE_PROCESS)
 	transition_tween.tween_property(monster_profile, "modulate", Color.TRANSPARENT, TWEEN_DURATION)

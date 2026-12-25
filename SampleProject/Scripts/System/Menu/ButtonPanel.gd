@@ -1,7 +1,7 @@
 extends VBoxContainer
 class_name InvMenuPanel
 
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var glow_timer: Timer
 @export var sound: PolyphonicMenuAudio
 var min_glow_intensity: float = 0.34
@@ -32,8 +32,9 @@ func _process(delta: float) -> void:
 		glow_timer.stop()
 			
 func _on_change_glow_timeout() -> void:
-	for child in children:
-		button_glow.bg_color = Color(glow_intensity, 0, 0)
+	if button_glow is StyleBoxFlat:
+		for child in children:
+			button_glow.bg_color = Color(glow_intensity, 0, 0)
 		
 func on_button_pressed(which):
 	sound.play_sound_effect_from_library("confirm")

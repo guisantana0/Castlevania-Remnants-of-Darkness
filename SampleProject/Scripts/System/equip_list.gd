@@ -1,7 +1,7 @@
 extends GridContainer
 class_name EquipMenu
 
-@export var button_glow: StyleBoxFlat
+@export var button_glow: StyleBox
 @export var glow_timer: Timer
 @export var sound: PolyphonicMenuAudio
 @export var weapons: WeaponCompendium
@@ -30,7 +30,6 @@ static var quick_weapons: Array = [null, null, null, null]
 static var quick_relics: Array = [null, null, null, null]
 
 func _ready() -> void:
-	get_child(0).flat = true
 	get_child(0)["theme_override_styles/focus"] = button_glow
 	get_child(0).pressed.connect(self.on_button_pressed.bind(get_child(0)))
 	get_child(0).focus_entered.connect(self.on_focused.bind(get_child(0)))
@@ -189,19 +188,19 @@ func initList(list: Array[Dictionary]):
 		var item_icon = item_entry["icon"]
 		var item_name = item_entry[getCurItemProperty("name")]
 		const LARGE_TEXT_MULTIPLIER: float = 1.2
-		const CUSTOM_MINIMUM_WIDTH_BEFORE_RESIZE: float = 122
-		const CUSTOM_MINIMUM_WIDTH_AFTER_RESIZE: float = 162
-		const QUANTITY_LABEL_MIN_WIDTH: float = 80
-		qty_label.custom_minimum_size = Vector2(QUANTITY_LABEL_MIN_WIDTH, 0)
+		const CUSTOM_MINIMUM_WIDTH_BEFORE_RESIZE: float = 160
+		const CUSTOM_MINIMUM_WIDTH_AFTER_RESIZE: float = 200
+		const QUANTITY_LABEL_MIN_WIDTH: float = 62
+		qty_label.custom_minimum_size = Vector2(QUANTITY_LABEL_MIN_WIDTH, 34)
 		qty_label.text = "x" + str(item_quantity)
 		qty_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+		qty_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 		get_parent().scroll_vertical = 0
 		qty_scroll.scroll_vertical = 0
 		qty_list.add_child(qty_label)
 		button.icon = item_icon
-		# Mantem o icone em 16 px mesmo quando o asset original e em alta resolucao.
 		button.expand_icon = true
-		button.add_theme_constant_override("icon_max_width", 16)
+		button.add_theme_constant_override("icon_max_width", 22)
 		button.text = item_name
 		children.append(button)
 		button["theme_override_styles/focus"] = button_glow
@@ -209,8 +208,9 @@ func initList(list: Array[Dictionary]):
 		button.focus_entered.connect(self.on_focused.bind(button))
 		button.state_machine = state_machine
 		button.desired_state = equipSlots.menu
-		button.flat = true
+		button.flat = false
 		button.custom_minimum_size.x = CUSTOM_MINIMUM_WIDTH_BEFORE_RESIZE
+		button.custom_minimum_size.y = 34
 		button.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		add_child(button)
 		button.fitTextInBox(LARGE_TEXT_MULTIPLIER)

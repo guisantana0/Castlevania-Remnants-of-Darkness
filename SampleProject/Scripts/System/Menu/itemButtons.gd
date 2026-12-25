@@ -7,6 +7,7 @@ class_name ItemButtons
 @export var labels: Control
 @export var preview_health_bar: TextureProgressBar
 @export var preview_mana_bar: TextureProgressBar
+@export var list_title: Label
 const DEFAULT_PREVIEW_BAR_COLOR: Color = Color.GREEN
 const PREVIEW_BAR_BLINKING_SPEED_SECONDS: float = 0.35
 
@@ -44,6 +45,8 @@ func on_focused(button):
 	super(button)
 	labels.SubStatValues.text = ""
 	deleteList()
+	if list_title != null:
+		list_title.text = button.text
 	match button.get_index():
 		0:
 			initList(1)
@@ -106,9 +109,9 @@ func deleteList() -> void:
 
 func initList(itemType: int) -> void:
 	const LARGE_TEXT_MULTIPLIER: float = 1.2
-	const CUSTOM_MINIMUM_WIDTH_BEFORE_RESIZE: float = 152
-	const CUSTOM_MINIMUM_WIDTH_AFTER_RESIZE: float = 192
-	const QUANTITY_LABEL_MIN_WIDTH: float = 80
+	const CUSTOM_MINIMUM_WIDTH_BEFORE_RESIZE: float = 160
+	const CUSTOM_MINIMUM_WIDTH_AFTER_RESIZE: float = 200
+	const QUANTITY_LABEL_MIN_WIDTH: float = 62
 
 	for slot in Global.player.stats.item_inventory:
 		var item = getItemFromCompendium(slot["id"])
@@ -116,20 +119,22 @@ func initList(itemType: int) -> void:
 			var item_button = InventoryButton.new()
 			if itemType == item.Type.CONSUMABLE or itemType == item.Type.MATERIAL:
 				var qty_label = Label.new()
-				qty_label.custom_minimum_size = Vector2(QUANTITY_LABEL_MIN_WIDTH, 0)
+				qty_label.custom_minimum_size = Vector2(QUANTITY_LABEL_MIN_WIDTH, 34)
 				qty_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+				qty_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 				qty_label.text = "x" + str(slot["quantity"])
 				qty_list.add_child(qty_label)
 			item_button.text = item["item_name"]
 			item_button.icon = item["icon"]
 			item_button.expand_icon = true
-			item_button.add_theme_constant_override("icon_max_width", 16)
+			item_button.add_theme_constant_override("icon_max_width", 24)
 			item_list.add_child(item_button)
 			item_list.children.append(item_button)
 			item_button.desired_state = menu
 			item_button.state_machine = state_machine
 			item_button.alignment = HORIZONTAL_ALIGNMENT_LEFT
-			item_button.flat = true
+			item_button.flat = false
+			item_button.custom_minimum_size.y = 34
 			item_button["theme_override_styles/focus"] = item_list.button_glow
 			item_button.pressed.connect(self.on_item_button_pressed.bind(item_button))
 			item_button.focus_entered.connect(self.on_item_focused.bind(item_button))
